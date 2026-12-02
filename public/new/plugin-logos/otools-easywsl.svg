@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="轻羽 EasyWSL">
+  <defs>
+    <linearGradient id="bg-otools-easywsl" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg-otools-easywsl)" />
+  <g fill="#fff">
+    <path d="M98 26c2 44-24 70-66 74 0-44 26-70 66-74z"/>
+  </g>
+  <path d="M38 94L88 40" fill="none" stroke="url(#bg-otools-easywsl)" stroke-width="7" stroke-linecap="round"/>
+</svg>

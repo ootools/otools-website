@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="咔咔贴">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7FAD"/>
+      <stop offset="1" stop-color="#FF4F8B"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="url(#bg)"/>
+  <!-- 相机机身 -->
+  <path d="M14 24h7l3-4h12l3 4h7a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4V28a4 4 0 0 1 4-4z" fill="#FFFFFF"/>
+  <!-- 顶部取景凸起 -->
+  <path d="M20 24l3-4h12l3 4z" fill="#FFE1EC"/>
+  <!-- 镜头 -->
+  <circle cx="32" cy="36" r="10" fill="#FF4F8B"/>
+  <circle cx="32" cy="36" r="6.5" fill="#FFFFFF"/>
+  <circle cx="32" cy="36" r="3" fill="#FF7FAD"/>
+  <circle cx="30.5" cy="34.5" r="1.2" fill="#FFFFFF"/>
+  <!-- 闪光灯 -->
+  <circle cx="49" cy="29" r="2" fill="#FFD34E"/>
+</svg>

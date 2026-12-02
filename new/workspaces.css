@@ -1,0 +1,201 @@
+/* These are miniature plugin views. Size their panes against the simulated
+   window, not the page: Panel workspaces can have different widths. */
+.otx-plugin-surface-inner { container: ot-window / inline-size; }
+.otw-workspace {
+  --w-bg: #1c1e22; --w-pane: #23262c; --w-rule: #393c43;
+  --w-muted: #abb1bf; --w-blue: #8bbcf7; --w-selection: #2c405a;
+  --w-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  display: grid; grid-template-columns: minmax(126px, 19%) minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr); flex: 1; min-height: 0; min-width: 0;
+  overflow: hidden; background: var(--w-bg); color: #e4e7ed;
+  font-size: clamp(11px, 1.42cqi, 13px); line-height: 1.45; color-scheme: dark;
+}
+.otw-workspace *, .otw-workspace *::before, .otw-workspace *::after { box-sizing: border-box; }
+.otw-workspace :is(button, input, textarea) { font: inherit; color: inherit; }
+.otw-workspace button { border: 0; background: transparent; }
+.otw-workspace button:disabled { cursor: default; opacity: .55; }
+.otw-workspace :focus-visible { outline: 2px solid #a4caff; outline-offset: -2px; }
+.otw-workspace :is(.otw-icon, .otx-icon) { width: 1.15em; height: 1.15em; flex: none; }
+.otw-sidebar { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: auto; background: var(--w-pane); border-right: 1px solid var(--w-rule); }
+.otw-sidebar > *, .otw-device-files > * { flex-shrink: 0; }
+.otw-main { display: flex; flex-direction: column; min-width: 0; min-height: 0; overflow: hidden; }
+.otw-toolbar, .otw-side-title, .otw-side-bottom, .otw-statusbar, .otw-branch-bar, .otw-diff-heading, .otw-db-tabs, .otw-db-filter { display: flex; align-items: center; gap: .55em; padding: .48em .8em; min-width: 0; flex: none; }
+.otw-toolbar, .otw-side-title, .otw-diff-heading { background: var(--w-pane); border-bottom: 1px solid var(--w-rule); }
+.otw-count, .otw-demo-tag, .otw-branch-label, .otw-device-summary { display: inline-block; white-space: nowrap; border-radius: 4px; padding: .1em .5em; background: #ffffff10; font-size: .85em; font-variant-numeric: tabular-nums; }
+.otw-demo-tag { margin-left: auto; color: #bbd4f3; background: #28374a; }
+.otw-count { color: #c2c6ce; }
+.otw-side-title .otw-count { margin-left: auto; }
+.otw-muted, .otw-workspace small, .otw-side-hint, .otw-side-bottom, .otw-empty-small { color: var(--w-muted); }
+.otw-side-hint, .otw-empty-small { padding: .65em .85em; font-size: .9em; }
+.otw-side-bottom, .otw-statusbar { font-size: .87em; border-top: 1px solid var(--w-rule); background: var(--w-pane); }
+.otw-side-bottom { margin-top: auto; }
+.otw-spacer { flex: 1; }
+.otw-segments, .otw-remote-actions, .otw-remote-actions span, .otw-segments button, .otw-statusbar span, .otw-sql-label { display: inline-flex; align-items: center; gap: .4em; }
+.otw-segments { gap: 1px; border: 1px solid var(--w-rule); border-radius: 6px; padding: 2px; background: #ffffff08; }
+.otw-segments button { padding: .23em .68em; border-radius: 4px; white-space: nowrap; }
+.otw-segments button.is-active { background: #454a53; color: #fff; box-shadow: 0 1px 3px #0004; }
+.otw-remote-actions { margin-left: auto; gap: .9em; color: var(--w-muted); font-size: .9em; }
+.otw-workspace button:not(:disabled):hover { background-color: #ffffff17; }
+.otw-workspace .is-selected { background-color: var(--w-selection); }
+.otw-online-dot, .otw-paused-dot, .otw-history-dot { display: inline-block; flex: none; width: .55em; height: .55em; border-radius: 50%; background: #81d781; }
+.otw-paused-dot { background: #e7b167; }
+
+/* Git: repository rail, staging area and line-by-line diff. */
+.otw-repo { display: flex; align-items: baseline; gap: .6em; padding: .8em; }
+.otw-repo strong, .otw-repo small, .otw-history-row small, .otw-db-connection small, .otw-device-card small { display: block; }
+.otw-repo .otw-count { margin-left: auto; }
+.otw-git-mark { color: #ff975d; font-weight: 700; font-style: normal; }
+.otw-branch-bar { background: #202226; border-bottom: 1px solid var(--w-rule); font-size: .9em; }
+.otw-branch-bar b, .otw-branch-label { color: var(--w-blue); }
+.otw-git-content { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr); }
+.otw-git-changes, .otw-diff { display: flex; flex-direction: column; min-height: 0; min-width: 0; overflow: auto; }
+.otw-git-changes { border-right: 1px solid var(--w-rule); }
+.otw-file-lists { flex: 1 0 auto; }
+.otw-file-group h3, .otw-history-heading { display: flex; align-items: center; gap: .65em; padding: .55em .8em; font-size: 1em; font-weight: 600; background: var(--w-pane); border-bottom: 1px solid var(--w-rule); }
+.otw-file-row, .otw-file-row button { display: flex; align-items: center; gap: .45em; }
+.otw-file-row { padding-left: .7em; }
+.otw-file-row input { width: 13px; height: 13px; accent-color: #649de5; }
+.otw-file-row button { min-width: 0; flex: 1; padding: .5em; text-align: left; }
+.otw-file-row button span, .otw-diff-heading strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.otw-file-row button b { margin-left: auto; }
+.otw-added { color: #89df90; } .otw-removed { color: #ffa4ae; } .otw-modified, .otw-key-icon { color: #efc171; }
+.otw-commit { display: grid; gap: .45em; padding: .65em; background: var(--w-pane); border-top: 1px solid var(--w-rule); }
+.otw-commit label { display: flex; justify-content: space-between; }
+.otw-commit textarea, .otw-filter-input { min-width: 0; padding: .4em .6em; border: 1px solid #454954; border-radius: 5px; background: #191b1f; }
+.otw-commit textarea { width: 100%; resize: none; }
+.otw-workspace .otw-primary-button, .otw-workspace .otw-stream-button { display: inline-flex; justify-content: center; align-items: center; gap: .35em; justify-self: end; padding: .35em .7em; border-radius: 4px; color: white; background: #396ba5; }
+.otw-diff { background: #252629; }
+.otw-diff-heading small { margin-left: auto; white-space: nowrap; }
+.otw-diff-code { flex: 1; min-height: 0; overflow: auto; font: .93em/1.65 var(--w-mono); }
+.otw-diff-hunk { padding: .4em .8em; background: #343941; color: #c5d8ec; }
+.otw-code-line { display: flex; width: max-content; min-width: 100%; }
+.otw-code-line code { white-space: pre; padding: 0 .45em; font: inherit; }
+.otw-line-number { width: 3em; flex: none; padding-right: .6em; color: #bcc1c8; background: #ffffff0b; border-right: 1px solid #ffffff14; text-align: right; }
+.otw-code-line.is-add { background: #144b37; color: #d4fee9; } .otw-code-line.is-remove { background: #623344; color: #ffe0e7; }
+.otw-history { flex: 1; overflow: auto; }
+.otw-history-row { display: flex; align-items: center; gap: .7em; padding: .65em .9em; border-bottom: 1px solid var(--w-rule); }
+.otw-history-dot { background: #8cb1ee; } .otw-history-row div { min-width: 0; overflow-wrap: anywhere; }
+.otw-history-row code { margin-left: auto; font: .9em var(--w-mono); color: var(--w-blue); }
+.otw-notice { flex: none; padding: .28em .8em; background: #193c30; color: #b4f3d1; font-size: .91em; }
+
+/* Database navigation, query bar and independently scrollable result set. */
+.otw-db-connection, .otw-tree-heading, .otw-tree-level, .otw-tree-item { display: flex; align-items: center; gap: .5em; padding: .45em .8em; }
+.otw-db-connection { padding-block: .9em; }
+.otw-db-connection > div { min-width: 0; } .otw-db-connection small { text-overflow: ellipsis; overflow: hidden; }
+.otw-db-connection .otw-icon, .otw-tree-item .otw-icon, .otw-sql-label { color: var(--w-blue); }
+.otw-tree-heading { margin-top: .4em; border-top: 1px solid var(--w-rule); font-weight: 600; color: var(--w-muted); }
+.otw-tree-indent { padding-left: 1.7em; } .otw-tree-indent-2 { padding-left: 2.5em; } .otw-table-item { padding-left: 3.4em; }
+.otw-schema-icon { color: #91d0aa; } .otw-tree-level .otw-icon { color: #d5b47f; }
+.otw-db-tabs { border-bottom: 1px solid var(--w-rule); } .otw-db-tabs > strong { color: var(--w-blue); }
+.otw-db-filter { background: var(--w-pane); }
+.otw-filter-input { display: inline-flex; align-items: center; gap: .4em; width: min(50%, 16em); }
+.otw-filter-input input { flex: 1; min-width: 0; width: 100%; background: transparent; border: 0; }
+.otw-filter-input button { display: grid; place-items: center; }
+.otw-table-scroll { flex: 1; min-height: 0; min-width: 0; overflow: auto; }
+.otw-data-table { width: 100%; border-collapse: separate; border-spacing: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.otw-data-table :is(td,th) { padding: .45em .7em; text-align: left; border-right: 1px solid var(--w-rule); border-bottom: 1px solid var(--w-rule); }
+.otw-data-table th { position: sticky; top: 0; z-index: 1; background: #2b3038; }
+.otw-data-table th button { display: flex; align-items: center; gap: .45em; width: 100%; text-align: left; }
+.otw-data-table th button span { color: #9199a7; } .otw-data-table th .is-sorted, .otw-data-table .is-email { color: var(--w-blue); }
+.otw-data-table tbody tr:nth-child(even) { background: #ffffff05; }
+.otw-data-table .otw-table-empty { text-align: left; color: var(--w-muted); }
+
+/* Android mirror: device rail and tools frame a checkerboard canvas. */
+.otw-android { --w-pane: #242538; --w-rule: #393a4e; display: flex; flex-direction: column; }
+.otw-android-body { display: flex; position: relative; min-height: 0; flex: 1; }
+.otw-android-brand, .otw-device-card button:first-child, .otw-device-folder, .otw-mirror-caption { display: flex; align-items: center; gap: .55em; }
+.otw-android-brand span, .otw-mirror-caption span { color: var(--w-muted); font-size: .88em; }
+.otw-device-summary { color: #bacbe7; }
+.otw-devices { flex: 0 0 21%; }
+.otw-device-card { padding: .5em; margin: .35em .6em; border: 1px solid var(--w-rule); border-radius: 6px; }
+.otw-device-card.is-selected { background: #273b48; border-color: #5c927e; box-shadow: inset 3px 0 #83cba4; }
+.otw-device-card button:first-child { width: 100%; text-align: left; }
+.otw-device-card button div { min-width: 0; overflow-wrap: anywhere; }
+.otw-device-card .otw-online-dot { margin-left: auto; }
+.otw-workspace .otw-stream-button { margin-top: .5em; }
+.otw-workspace .otw-stream-button.is-streaming { background: #97454e; }
+.otw-mirror-stage { display: flex; flex-direction: column; min-width: 0; flex: 1; background: repeating-conic-gradient(#19191e 0 25%, #1f1f25 0 50%) 0 0 / 16px 16px; }
+.otw-mirror-caption, .otw-mirror-bottom { padding: .45em .7em; font-size: .9em; }
+.otw-mirror-caption span { margin-left: auto; }
+.otw-mirror-bottom { color: var(--w-muted); text-align: center; }
+.otw-phone-area { container-type: size; display: grid; place-items: center; flex: 1; min-height: 0; min-width: 0; }
+.otw-phone { display: flex; flex-direction: column; width: min(88cqw, 42cqh); aspect-ratio: 9 / 20; overflow: hidden; container-type: inline-size; border-radius: 1em; border: 2px solid #454550; box-shadow: 0 4px 15px #0006; color: #21382f; background: radial-gradient(ellipse at 90% 90%, #adc3e2 0 31%, transparent 32%), radial-gradient(ellipse at -25% 92%, #a6cfaf 0 53%, transparent 54%), #dfebdb; }
+.otw-phone.is-landscape { width: min(94cqw, 190cqh); aspect-ratio: 20 / 9; }
+.otw-phone-status, .otw-phone-nav { display: flex; align-items: center; justify-content: space-between; flex: none; font: 650 clamp(7px, 5cqi, 11px)/1.3 system-ui,sans-serif; }
+.otw-phone-status { position: relative; padding: .45em .8em; }
+.otw-phone-status span { display: inline-flex; align-items: center; }
+.otw-phone-camera { position: absolute; left: 50%; width: .55em; height: .55em; border-radius: 100%; background: #252c30; }
+.otw-phone-nav { justify-content: center; padding: .35em; }
+.otw-phone-nav span { width: 30%; height: 3px; background: #42564c; border-radius: 10px; }
+.otw-phone-home, .otw-phone-browser { min-height: 0; flex: 1; overflow: auto; padding: 6%; font-size: clamp(8px, 6cqi, 13px); }
+.otw-phone-home { display: flex; flex-direction: column; }
+.otw-phone-date { font-size: .95em; } .otw-phone-clock { font-size: 2.8em; line-height: 1.1; font-weight: 350; letter-spacing: -.06em; }
+.otw-phone-home p { font-size: .88em; }
+.otw-phone-home .otw-phone-search { margin: auto 0 .7em; display: flex; align-items: center; gap: .45em; padding: .55em .65em; border-radius: 2em; color: #36463e; background: #fffffff0; text-align: left; }
+.otw-phone-search span:first-child { font-weight: 750; color: #3574c0; }
+.otw-phone-search svg { margin-left: auto; }
+.otw-phone-apps { display: flex; justify-content: space-between; gap: .25em; }
+.otw-phone-apps > * { display: grid; justify-items: center; gap: .3em; font-size: .85em; }
+.otw-phone-apps i { display: grid; place-items: center; width: 2em; height: 2em; border-radius: 50%; background: #f4f6f8; font-weight: 700; font-style: normal; }
+.otw-browser-app i { background: radial-gradient(circle, #4996eb 0 24%, white 25% 29%, transparent 30%), conic-gradient(#e8bd50 0 33%, #55a36a 0 66%, #dd6461 0); }
+.otw-phone-apps .otw-phone-photos { color: #cb686a; } .otw-phone-apps .otw-phone-settings { color: #526e88; }
+.otw-phone-browser { background: #fff; color: #29313b; }
+.otw-browser-address { display: flex; justify-content: space-between; border-radius: .5em; background: #edf0f5; padding: .3em .5em; margin-bottom: .6em; }
+.otw-browser-banner { padding: .8em; margin: .5em 0; border-radius: .5em; color: white; background: linear-gradient(120deg,#3378c4,#31846b); }
+.otw-browser-banner span, .otw-browser-lines i { display: block; }
+.otw-browser-lines i { margin: .3em 0; height: .4em; border-radius: 2px; background: #e5e8ed; }
+.otw-browser-lines i:last-child { width: 60%; }
+.otw-browser-tiles { display: grid; grid-template-columns: repeat(3,1fr); gap: .3em; margin-block: .55em; }
+.otw-browser-tiles span { padding: .6em .1em; text-align: center; border-radius: .35em; background: #edf0f4; }
+.otw-phone-browser small { color: #586371; }
+.otw-stream-empty { display: grid; gap: .5em; justify-items: center; padding: .75em; text-align: center; }
+.otw-stream-empty p { color: var(--w-muted); }
+.otw-mirror-tools, .otw-device-files { display: flex; flex-direction: column; min-height: 0; overflow: auto; border-left: 1px solid var(--w-rule); background: var(--w-pane); }
+.otw-mirror-tools { flex: 0 0 3em; align-items: center; padding: .35em 0; }
+.otw-mirror-tools button, .otw-device-files button { display: grid; place-items: center; flex: none; width: 2.6em; height: 2.5em; border-radius: .4em; }
+.otw-mirror-tools button[aria-pressed=true] { color: var(--w-blue); background: var(--w-selection); }
+.otw-tool-divider { width: 60%; border-top: 1px solid var(--w-rule); margin: .35em 0; }
+.otw-device-files { flex: 0 0 19%; }
+.otw-device-files button { margin-left: auto; }
+.otw-files-path, .otw-files-storage, .otw-device-folder { padding: .45em .8em; border-bottom: 1px solid var(--w-rule); }
+.otw-files-storage { color: var(--w-blue); } .otw-device-folder svg { color: #d8ae70; }
+
+/* Collapse secondary navigation before it squeezes the primary work area. */
+@container ot-window (max-width: 660px) {
+  .otw-git { grid-template-columns: minmax(0,1fr); }
+  .otw-git-repos, .otw-android-brand > span { display: none; }
+  .otw-db { grid-template-columns: minmax(98px, 22%) minmax(0,1fr); }
+  .otw-table-item { padding-left: 1.4em; }
+  .otw-device-files { position: absolute; z-index: 2; right: 3em; top: 0; bottom: 0; width: min(48%, 155px); box-shadow: -4px 0 12px #0005; }
+}
+@container ot-window (max-width: 445px) {
+  .otw-workspace { font-size: 11px; }
+  .otw-remote-actions, .otw-branch-bar small, .otw-diff-heading small, .otw-db-tabs > .otw-muted { display: none; }
+  .otw-git-content { grid-template-columns: minmax(0,43%) minmax(0,1fr); }
+  .otw-file-row button svg, .otw-file-row button b { display: none; }
+  .otw-file-row { gap: 1px; padding-left: 3px; }
+  .otw-file-row button { padding-inline: 2px; }
+  .otw-db { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr); }
+  .otw-db-sidebar { flex-direction: row; align-items: center; overflow: auto; border: 0; border-bottom: 1px solid var(--w-rule); }
+  .otw-db-sidebar > :not(.otw-table-item) { display: none; }
+  .otw-db-sidebar .otw-table-item { padding: .35em .55em; }
+  .otw-table-item > span:first-child, .otw-db-toolbar { display: none; }
+  .otw-db-tabs, .otw-db-filter { padding: .25em .45em; }
+  .otw-devices { flex-basis: 26%; }
+  .otw-devices .otw-tree-heading, .otw-devices .otw-side-bottom, .otw-devices .otw-empty-small, .otw-device-card small, .otw-device-card button:first-child svg, .otw-device-card .otw-online-dot { display: none; }
+  .otw-device-card { padding: .4em; margin: .25em; }
+  .otw-device-card .otw-stream-button { padding: .35em .4em; }
+  .otw-device-card .otw-stream-button svg, .otw-mirror-caption span, .otw-mirror-bottom { display: none; }
+  .otw-mirror-caption { font-size: 10px; padding: .15em .45em; }
+  .otw-phone-home { padding: 5%; }
+}
+@media (max-width: 680px) {
+  .otw-toolbar, .otw-statusbar, .otw-branch-bar, .otw-diff-heading { padding: .2em .45em; }
+  .otw-file-group h3 { padding: .35em .55em; }
+  .otw-workspace .otw-history-row { padding: .4em .6em; }
+}
+@media (max-width: 390px) {
+  .otw-diff-heading > svg, .otw-device-summary, .otw-file-group .otw-count { display: none; }
+  .otw-diff-heading { gap: .2em; } .otw-line-number { width: 1.9em; }
+  .otw-phone-status { padding: .2em .4em; }
+}

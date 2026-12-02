@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 720" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="base" x2=".84" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#131638"/><stop offset=".48" stop-color="#233f96"/><stop offset="1" stop-color="#090f2f"/></linearGradient>
+    <linearGradient id="ribbon" x1="0" y1=".1" x2="1" y2=".56"><stop stop-color="#2a3581"/><stop offset=".35" stop-color="#7984ef"/><stop offset=".65" stop-color="#abaffb"/><stop offset="1" stop-color="#67cbe8"/></linearGradient>
+    <linearGradient id="deep" x1="0" y1="1" x2=".9" y2="0"><stop stop-color="#131331"/><stop offset=".36" stop-color="#212988"/><stop offset=".7" stop-color="#5266e8"/><stop offset="1" stop-color="#82ceef"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1=".25" x2="1" y2=".52"><stop stop-color="#c0a9ff" stop-opacity=".7"/><stop offset=".54" stop-color="#a7e6ff" stop-opacity=".24"/><stop offset="1" stop-color="#8edaff" stop-opacity="0"/></linearGradient>
+    <radialGradient id="bloom"><stop stop-color="#ac8fff" stop-opacity=".42"/><stop offset="1" stop-color="#6964e3" stop-opacity="0"/></radialGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="29"/></filter>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1400v720H0z"/>
+  <ellipse fill="url(#bloom)" cx="230" cy="45" rx="610" ry="370"/>
+  <path fill="url(#deep)" d="M-100 663C202 469 329 195 578 250c260 57 363 296 577 206 130-55 201-200 345-280v590H-100Z"/>
+  <path fill="#0c1243" opacity=".46" filter="url(#soft)" d="M-91 580C175 419 326 128 565 160c267 36 402 373 653 273 89-35 170-115 257-186v138c-59 64-143 180-267 221-253 83-433-193-685-210C367 386 189 620-91 705Z"/>
+  <path fill="url(#ribbon)" d="M-100 489C126 398 260 134 485 112c259-26 382 254 624 265 146 6 270-107 381-236v128c-119 143-251 218-386 211-249-13-402-285-622-249C292 262 134 537-100 622Z"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="2" d="M-100 489C126 398 260 134 485 112c259-26 382 254 624 265 146 6 270-107 381-236"/>
+  <path fill="url(#deep)" opacity=".72" d="M-65 777C185 541 383 436 562 470c204 38 316 173 505 139 143-26 244-123 389-291v448Z"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="2" opacity=".46" d="M-65 777C185 541 383 436 562 470c204 38 316 173 505 139 143-26 244-123 389-291"/>
+</svg>
