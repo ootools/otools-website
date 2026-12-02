@@ -5,6 +5,7 @@ import './home/home.css';
 
 // ── 首页（全新设计：深色沉浸叙事）─────────────────────────────────────────────
 import HomeHero from './components/HomeHero.vue';
+import HomeInteractivePanel from './components/HomeInteractivePanel.vue';
 import LogoMarquee from './components/LogoMarquee.vue';
 import ReplaceMatrix from './components/ReplaceMatrix.vue';
 import ScrollStory from './components/ScrollStory.vue';
@@ -13,6 +14,9 @@ import PlatformEdge from './components/PlatformEdge.vue';
 import PluginWall from './components/PluginWall.vue';
 import HomeCta from './components/HomeCta.vue';
 import DevPorting from './components/DevPorting.vue';
+import '../../new/experience.css';
+import '../../new/workspaces.css';
+import '../../new/demos/demos.css';
 
 // ── 旧首页组件（保留注册，兼容 features 等页面与历史引用）──────────────────────
 import HeroIntro from './components/HeroIntro.vue';
@@ -31,6 +35,7 @@ export default {
   enhanceApp({ app }) {
     // 新首页
     app.component('HomeHero', HomeHero);
+    app.component('HomeInteractivePanel', HomeInteractivePanel);
     app.component('LogoMarquee', LogoMarquee);
     app.component('ReplaceMatrix', ReplaceMatrix);
     app.component('ScrollStory', ScrollStory);

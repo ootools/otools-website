@@ -5,6 +5,8 @@ aside: false
 
 <HomeHero />
 
+<HomeInteractivePanel />
+
 <LogoMarquee />
 
 <ReplaceMatrix />
