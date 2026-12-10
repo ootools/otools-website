@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="RemoteCtrl">
+  <defs>
+    <linearGradient id="bg-otools-remotecrl" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg-otools-remotecrl)" />
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="18" y="26" width="92" height="62" rx="10"/>
+    <path d="M64 88v14"/>
+    <path d="M52 102h24"/>
+  </g>
+  <g fill="#fff">
+    <path d="M68 44l14 32 5-12 13-5z"/>
+  </g>
+</svg>
