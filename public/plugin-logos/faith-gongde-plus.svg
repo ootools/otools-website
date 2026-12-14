@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="功德+1">
+  <defs>
+    <linearGradient id="bg-faith-gongde-plus" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#b45309" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg-faith-gongde-plus)" />
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="58" cy="72" r="26"/>
+    <path d="M82 46l14-14"/>
+    <path d="M32 103q26 11 52 0"/>
+  </g>
+  <g fill="#fff">
+    <path d="M42 68A14 14 0 0 0 74 68A20 20 0 0 1 42 68Z"/>
+    <circle cx="78" cy="51" r="9"/>
+  </g>
+</svg>

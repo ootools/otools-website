@@ -166,9 +166,28 @@ function run() {
         <div class="otd-wish-shelf"><span v-for="i in 5" :key="i" :class="{ 'is-lit': i <= count }">★</span></div>
       </template>
       <template v-else>
-        <div class="otd-independent-placeholder"><div class="otd-placeholder-icon">{{ demo.kind === 'regex' ? '/.*' : demo.kind === 'color' ? '#6E' : demo.kind === 'calc' ? '∑' : 'OT' }}</div><b>{{ demo.hint }}</b><small>所有内容都来自固定示例，操作只影响当前插件实例。</small></div>
+        <div class="otd-independent-placeholder">
+          <div class="otd-placeholder-icon">{{ demo.kind === 'regex' ? '/.*' : demo.kind === 'color' ? '#6E' : demo.kind === 'calc' ? '∑' : 'OT' }}</div>
+          <b>{{ demo.hint }}</b>
+          <div class="otd-mock-rows">
+            <div v-for="(nav, i) in demo.navigation" :key="nav" class="otd-mock-row">
+              <span class="otd-mock-index">{{ String(i + 1).padStart(2, '0') }}</span>
+              <b>{{ nav }}</b>
+              <small>{{ i === 0 ? demo.expected : '本地示例 · ' + (i + 3) + ' 条记录' }}</small>
+            </div>
+          </div>
+          <small>所有内容都来自固定示例，操作只影响当前插件实例。</small>
+        </div>
       </template>
       <p class="otd-independent-status">{{ result }}</p>
     </section>
   </DemoShell>
 </template>
+
+<style scoped>
+.otd-mock-rows { display: grid; gap: 6px; width: min(560px, 100%); margin: 12px auto 4px; text-align: left; }
+.otd-mock-row { display: grid; grid-template-columns: 28px 1fr auto; align-items: center; gap: 10px; padding: 9px 12px; border: 1px solid #ffffff14; border-radius: 7px; background: #ffffff08; }
+.otd-mock-row:nth-child(2n) { background: #ffffff04; }
+.otd-mock-index { color: var(--otd-accent); font-family: var(--otd-mono); font-size: 11px; }
+.otd-mock-row small { color: var(--otd-dim); }
+</style>

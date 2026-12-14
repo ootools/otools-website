@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b6fa8"/>
+      <stop offset="1" stop-color="#08304f"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffd977"/>
+      <stop offset="1" stop-color="#f2913d"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#sea)"/>
+  <path d="M0 372 Q 96 328 192 372 T 384 372 T 512 372 L512 512 L0 512 Z" fill="#0a3c60" opacity=".65"/>
+  <circle cx="118" cy="126" r="10" fill="#8fd4f5" opacity=".55"/>
+  <circle cx="158" cy="88" r="6" fill="#8fd4f5" opacity=".4"/>
+  <circle cx="402" cy="104" r="7" fill="#8fd4f5" opacity=".4"/>
+  <g transform="translate(256 256)">
+    <path d="M-150 0 C -100 -78 60 -86 132 0 C 60 86 -100 78 -150 0 Z" fill="url(#fish)"/>
+    <path d="M132 0 L 202 -58 L 190 0 L 202 58 Z" fill="#f2913d"/>
+    <path d="M-8 -66 L 42 -112 L 62 -52 Z" fill="#ffca6a"/>
+    <path d="M-8 66 L 42 112 L 62 52 Z" fill="#ffca6a" opacity=".8"/>
+    <circle cx="-92" cy="-16" r="14" fill="#08304f"/>
+    <circle cx="-96" cy="-20" r="5" fill="#ffffff"/>
+    <path d="M-40 -34 Q -8 0 -40 34" fill="none" stroke="#c96b28" stroke-width="8" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <path d="M256 74 L 262 90 L 279 96 L 262 102 L 256 118 L 250 102 L 233 96 L 250 90 Z" fill="#ffe9a8" opacity=".85"/>
+</svg>

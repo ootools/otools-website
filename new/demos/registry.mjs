@@ -478,20 +478,6 @@ export const builtinDemos = {
     ],
     "source": "plugins/otools-pic-collage/src/App.vue"
   },
-  "otools-imgup": {
-    "id": "otools-imgup",
-    "label": "PicBed 图床",
-    "family": "Canvas",
-    "kind": "upload",
-    "action": "模拟上传图片",
-    "expected": "https://demo.invalid/",
-    "navigation": [
-      "账号管理",
-      "上传队列",
-      "图片管理"
-    ],
-    "source": "plugins/otools-imgup/src/App.vue"
-  },
   "otools-cad-viewer": {
     "id": "otools-cad-viewer",
     "label": "CAD 查看器",

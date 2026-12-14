@@ -22,7 +22,100 @@ export type PluginLandingKey =
   | 'otools-vectorcraft'
   | 'otools-filmcraft'
   | 'otools-effectcraft'
-  | 'otools-lightcraft';
+  | 'facepack'
+  | 'faith-gongde-plus'
+  | 'gif'
+  | 'kelp-qrcode'
+  | 'mind-map-free'
+  | 'otools-ai-switch'
+  | 'otools-aigv'
+  | 'otools-aimp'
+  | 'otools-almanac'
+  | 'otools-audio'
+  | 'otools-cad-viewer'
+  | 'otools-cftunnel'
+  | 'otools-clipboard'
+  | 'otools-colorpicker'
+  | 'otools-concat'
+  | 'otools-compositor'
+  | 'otools-container'
+  | 'otools-crop'
+  | 'otools-cutout'
+  | 'otools-daymark'
+  | 'otools-disk'
+  | 'otools-doudizhu'
+  | 'otools-download'
+  | 'otools-draftcalc'
+  | 'otools-easel'
+  | 'otools-easywsl'
+  | 'otools-excalidraw'
+  | 'otools-fanyi'
+  | 'otools-feixingqi'
+  | 'otools-figcraft'
+  | 'otools-fileshare'
+  | 'otools-fishing'
+  | 'otools-gomoku'
+  | 'otools-github'
+  | 'otools-http'
+  | 'otools-idescriptor'
+  | 'otools-idphoto'
+  | 'otools-image-tools'
+  | 'otools-imagehost'
+  | 'otools-jimao'
+  | 'otools-kakatie'
+  | 'otools-live'
+  | 'otools-lingchat'
+  | 'otools-linuxdo'
+  | 'otools-localsend'
+  | 'otools-mac-helper'
+  | 'otools-markdown'
+  | 'otools-microvm'
+  | 'otools-nav'
+  | 'otools-ngork'
+  | 'otools-notes'
+  | 'otools-ollama'
+  | 'otools-os-helper'
+  | 'otools-pakcap'
+  | 'otools-period'
+  | 'otools-photocraft'
+  | 'otools-pic-collage'
+  | 'otools-portkill'
+  | 'otools-princess'
+  | 'otools-puter-video'
+  | 'otools-rates'
+  | 'otools-recording'
+  | 'otools-regex'
+  | 'otools-releasehub'
+  | 'otools-rscode'
+  | 'otools-remotecrl'
+  | 'otools-reqwall'
+  | 'otools-resume-helper'
+  | 'otools-screendraw'
+  | 'otools-seal-play'
+  | 'otools-snake'
+  | 'otools-soundcraft'
+  | 'otools-spacelens'
+  | 'otools-sslgo'
+  | 'otools-starfish'
+  | 'otools-stock'
+  | 'otools-tangshi'
+  | 'otools-toonflow'
+  | 'otools-tts'
+  | 'otools-uniplayer'
+  | 'otools-v2ex'
+  | 'otools-vm'
+  | 'otools-weiqi'
+  | 'otools-xiangqi'
+  | 'otools-yoyomusic'
+  | 'otools-ziplark'
+  | 'otools-zitext'
+  | 'otools-wish-book'
+  | 'photopea-editor'  | 'facepack'
+  | 'faith-gongde-plus'
+  | 'gif'
+  | 'kelp-qrcode'
+  | 'mind-map-free'
+  | 'photopea-editor'  | 'otools-lightcraft';
 
 export interface PluginLandingMeta {
   /** 展示名（品牌名不翻译） */
@@ -149,17 +242,19 @@ export const pluginLandingMeta: Record<PluginLandingKey, PluginLandingMeta> = {
     name: 'Term',
     colors: pluginAccent.ssh,
     releases: `${RELEASES}/plugin-app-otools-term-v0.1.4`,
-    // ⚠️ 不要用workspace（未连接态，画面 90% 是「请选择一个服务器」的空白色块）。
-    // 主图与功能实景都用连接后的状态，这也是用户明确要求过的（「截图太空了」）。
+    // 主图仍用已连接终端；workspace 现在是填好字段的「新建连接」弹窗实景，
+    // forwarding 展示 MySQL/Redis 端口转发与 SOCKS5 代理运行状态。
     screenshots: [
       { key: 'connected', label: 'Connected' },
       { key: 'sftp', label: 'SFTP' },
+      { key: 'forwarding', label: 'Forwarding' },
+      { key: 'workspace', label: 'New connection' },
     ],
     highlights: ['', '', ''],
     features: [
       { key: 'ssh', shot: 'connected' },
       { key: 'sftp', shot: 'sftp' },
-      { key: 'forward' },
+      { key: 'forward', shot: 'forwarding' },
     ],
     shotLangs: ['zh-CN', 'en-US', 'de-DE', 'es-ES', 'ja-JP', 'ko-KR', 'ru-RU', 'ar-SA'],
   },
@@ -232,11 +327,13 @@ export const pluginLandingMeta: Record<PluginLandingKey, PluginLandingMeta> = {
     screenshots: [
       { key: 'devices', label: 'Devices' },
       { key: 'mirror', label: 'Mirror' },
+      { key: 'files', label: 'File browser' },
+      { key: 'apps', label: 'Apps' },
     ],
     highlights: ['', '', ''],
     features: [
-      { key: 'mirror', shot: 'devices' },
-      { key: 'control', shot: 'mirror' },
+      { key: 'mirror', shot: 'mirror' },
+      { key: 'control', shot: 'devices' },
       { key: 'wireless' },
     ],
     shotLangs: ['zh-CN', 'en-US', 'de-DE', 'es-ES', 'ja-JP', 'ko-KR', 'ru-RU', 'ar-SA'],
@@ -501,6 +598,1438 @@ export const pluginLandingMeta: Record<PluginLandingKey, PluginLandingMeta> = {
       { key: 'develop', shot: 'demo' },
       { key: 'raw' },
       { key: 'export' },
+    ],
+  },
+  'facepack': {
+    name: 'Facepack',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '表情搜索', shot: 'overview' },
+      { key: '空白制作', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'faith-gongde-plus': {
+    name: '功德+1',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '木鱼', shot: 'overview' },
+      { key: '祈福', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'gif': {
+    name: 'GIF',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '项目', shot: 'overview' },
+      { key: '素材', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'kelp-qrcode': {
+    name: 'QRCode',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '编码内容', shot: 'overview' },
+      { key: '样式', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'mind-map-free': {
+    name: '思维导图',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '大纲', shot: 'overview' },
+      { key: '主题', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-ai-switch': {
+    name: 'AI Switch · AI本地网关',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '模型路由', shot: 'overview' },
+      { key: '连接池', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-aigv': {
+    name: 'Novella Studio',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '项目', shot: 'overview' },
+      { key: '角色', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-aimp': {
+    name: 'AIMP Writer',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '选题策划', shot: 'overview' },
+      { key: '文章列表', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-almanac': {
+    name: 'Chronos Almanac',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '万年历', shot: 'overview' },
+      { key: '节气', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-audio': {
+    name: 'AudioLab',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '素材库', shot: 'overview' },
+      { key: '轨道', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-cad-viewer': {
+    name: 'CAD 查看器',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '图层', shot: 'overview' },
+      { key: '布局', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-cftunnel': {
+    name: 'CFTunnel',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '隧道', shot: 'overview' },
+      { key: '公共主机名', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-clipboard': {
+    name: 'Clipboard History',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '历史', shot: 'overview' },
+      { key: '收藏', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-colorpicker': {
+    name: 'Color Picker',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '取色器', shot: 'overview' },
+      { key: '颜色库', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-concat': {
+    name: 'Concat',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '素材库', shot: 'overview' },
+      { key: '时间线', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-compositor': {
+    name: '合成器专业版',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '合成', shot: 'overview' },
+      { key: '素材', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-container': {
+    name: 'Podman Container',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '容器', shot: 'overview' },
+      { key: '镜像', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-crop': {
+    name: 'CropStudio',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '框选截图', shot: 'overview' },
+      { key: '标注', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-cutout': {
+    name: '抠图',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '选择图片', shot: 'overview' },
+      { key: '原图对比', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-daymark': {
+    name: 'Daymark',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '倒数日', shot: 'overview' },
+      { key: '日历', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-disk': {
+    name: 'DiskCleaner',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '总览', shot: 'overview' },
+      { key: '开发缓存', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-doudizhu': {
+    name: 'Fight the Landlord',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '牌桌', shot: 'overview' },
+      { key: '记牌器', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-download': {
+    name: 'Download',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '全部任务', shot: 'overview' },
+      { key: '下载中', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-draftcalc': {
+    name: 'Draft Calculator',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '稿纸', shot: 'overview' },
+      { key: '算式', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-easel': {
+    name: 'Easel',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '账号画像', shot: 'overview' },
+      { key: '选题', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-easywsl': {
+    name: 'EasyWSL',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '发行版', shot: 'overview' },
+      { key: '资源配置', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-excalidraw': {
+    name: 'Excalidraw',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '选择', shot: 'overview' },
+      { key: '矩形', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-fanyi': {
+    name: 'Fanyi',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '聚合翻译', shot: 'overview' },
+      { key: '收藏', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-feixingqi': {
+    name: 'Aeroplane Chess',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '棋盘', shot: 'overview' },
+      { key: '玩家', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-figcraft': {
+    name: 'FigCraft',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '画布', shot: 'overview' },
+      { key: '组件', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-fileshare': {
+    name: 'File Share',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文件', shot: 'overview' },
+      { key: '分享', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-fishing': {
+    name: 'Deep Sea Fishing',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '渔场', shot: 'overview' },
+      { key: '鱼篓', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-gomoku': {
+    name: 'Gomoku',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '棋盘', shot: 'overview' },
+      { key: '对局', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-github': {
+    name: 'GitHub',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '热门仓库', shot: 'overview' },
+      { key: '代码', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-http': {
+    name: 'HttpWorkbench',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '请求集合', shot: 'overview' },
+      { key: '环境变量', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-idescriptor': {
+    name: 'iDescriptor',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '设备', shot: 'overview' },
+      { key: '硬件', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-idphoto': {
+    name: 'ID Photo',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '证件照', shot: 'overview' },
+      { key: '换底色', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-image-tools': {
+    name: 'Image Tools',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '图片', shot: 'overview' },
+      { key: '批处理', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-imagehost': {
+    name: 'ImageHost',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '上传', shot: 'overview' },
+      { key: '图床配置', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-jimao': {
+    name: 'Jimao Port',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '港区', shot: 'overview' },
+      { key: '任务', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-kakatie': {
+    name: 'Kaka Sticker',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '取景器', shot: 'overview' },
+      { key: '相框', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-live': {
+    name: 'Body Care',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '今日计划', shot: 'overview' },
+      { key: '提醒', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-lingchat': {
+    name: 'LingChat Companion',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '陪伴', shot: 'overview' },
+      { key: '对话', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-linuxdo': {
+    name: 'LINUXDO',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '最新', shot: 'overview' },
+      { key: '分类', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-localsend': {
+    name: 'LocalSend · 局域网互传',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '附近设备', shot: 'overview' },
+      { key: '发送', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-mac-helper': {
+    name: 'Mac 助手',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '概览', shot: 'overview' },
+      { key: '滚轮', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-markdown': {
+    name: 'SeagrassMarkdown',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文档树', shot: 'overview' },
+      { key: 'README.md', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-microvm': {
+    name: 'MicroVM',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '虚拟机', shot: 'overview' },
+      { key: '存储卷', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-nav': {
+    name: 'SardineNav',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '全部书签', shot: 'overview' },
+      { key: '开发文档', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-ngork': {
+    name: 'Ngork',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '隧道列表', shot: 'overview' },
+      { key: '域名映射', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-notes': {
+    name: 'Notes',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      // overview=单张便签编辑（正文+待办），active=便签列表（全部便笺）。按截图内容对齐配图。
+      { key: '全部便笺', shot: 'active' },
+      { key: '文字', shot: 'overview' },
+      { key: 'try' },
+    ],
+  },
+  'otools-ollama': {
+    name: 'Ollama',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '本地模型', shot: 'overview' },
+      { key: '对话记录', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-os-helper': {
+    name: 'OS Helper',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '垃圾清理', shot: 'overview' },
+      { key: '启动项', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-pakcap': {
+    name: 'Pakcap',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '会话列表', shot: 'overview' },
+      { key: 'HTTPS 证书', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-period': {
+    name: 'Luna Period',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '周期', shot: 'overview' },
+      { key: '日历', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-photocraft': {
+    name: 'PhotoCraft',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '图层', shot: 'overview' },
+      { key: '滤镜', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-pic-collage': {
+    name: '蓝鲸拼图',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'adjust', label: 'adjust' },
+      { key: 'appearance', label: 'appearance' },
+      { key: 'editor', label: 'editor' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '模板', shot: 'adjust' },
+      { key: '素材', shot: 'appearance' },
+      { key: 'try' },
+    ],
+  },
+  'otools-portkill': {
+    name: 'PortKill',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '监听端口', shot: 'overview' },
+      { key: '常用端口', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-princess': {
+    name: 'Princess Dress Up',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '衣橱', shot: 'overview' },
+      { key: '搭配', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-puter-video': {
+    name: 'Video Studio',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '素材', shot: 'overview' },
+      { key: '时间线', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-rates': {
+    name: 'Ripple Rates',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '汇率', shot: 'overview' },
+      { key: '换算', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-recording': {
+    name: 'Recording Studio',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '区域录制', shot: 'overview' },
+      { key: '屏幕', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-regex': {
+    name: 'RegexLab',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'presets', label: 'presets' },
+      { key: 'replace', label: 'replace' },
+      { key: 'batch', label: 'batch' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '测试', shot: 'overview' },
+      { key: '表达式', shot: 'active' },
+      { key: 'presets', shot: 'presets' },
+      { key: 'replace', shot: 'replace' },
+      { key: 'batch', shot: 'batch' },
+    ],
+    shotLangs: ['zh-CN', 'en-US'],
+  },
+  'otools-releasehub': {
+    name: 'ReleaseHub',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '仓库', shot: 'overview' },
+      { key: '版本', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-rscode': {
+    name: 'RSCode Editor',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文件树', shot: 'overview' },
+      { key: '编辑器', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-remotecrl': {
+    name: 'RemoteCtrl',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '连接', shot: 'overview' },
+      { key: '受控端', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-reqwall': {
+    name: '需求墙',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '全部需求', shot: 'overview' },
+      { key: '功能', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-resume-helper': {
+    name: '简历助手',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '个人信息', shot: 'overview' },
+      { key: '求职意向', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-screendraw': {
+    name: 'Screen Draw',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '画笔', shot: 'overview' },
+      { key: '形状', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-seal-play': {
+    name: '电子印章',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '公司章', shot: 'overview' },
+      { key: '合同章', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-snake': {
+    name: 'Snake',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '游戏', shot: 'overview' },
+      { key: '体感', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-soundcraft': {
+    name: 'SoundCraft',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '工程', shot: 'overview' },
+      { key: '多轨', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-spacelens': {
+    name: 'SpaceLens',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '总览', shot: 'overview' },
+      { key: '树图', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-sslgo': {
+    name: 'SSLGo',
+    colors: ['#0ea5e9', '#2563eb'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '证书列表', shot: 'overview' },
+      { key: 'ACME 账户', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-starfish': {
+    name: 'Starfish',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: 'JSON', shot: 'overview' },
+      { key: 'Base64', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-stock': {
+    name: 'Stock Desk',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '自选', shot: 'overview' },
+      { key: '行情', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-tangshi': {
+    name: 'Poem Scroll',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '诗库', shot: 'overview' },
+      { key: '随机', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-toonflow': {
+    name: 'Toonflow',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '项目', shot: 'overview' },
+      { key: '剧本', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-tts': {
+    name: 'BelugaTTS',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文本转语音', shot: 'overview' },
+      { key: '音色库', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-uniplayer': {
+    name: 'UniPlayer',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '媒体库', shot: 'overview' },
+      { key: '播放列表', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-v2ex': {
+    name: 'V2EX',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '节点', shot: 'overview' },
+      { key: '主题', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-vm': {
+    name: 'VM',
+    colors: ['#8b5cf6', '#6366f1'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '虚拟机', shot: 'overview' },
+      { key: '快照', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-weiqi': {
+    name: 'Weiqi',
+    colors: ['#14b8a6', '#0f766e'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '棋盘', shot: 'overview' },
+      { key: '对局', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-xiangqi': {
+    name: 'Xiangqi',
+    colors: ['#f43f5e', '#be123c'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '棋盘', shot: 'overview' },
+      { key: '对局', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-yoyomusic': {
+    name: 'YoYoMusic',
+    colors: ['#eab308', '#f97316'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '音乐库', shot: 'overview' },
+      { key: '歌词', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-ziplark': {
+    name: 'Ziplark Archiver',
+    colors: ['#3b82f6', '#8b5cf6'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '归档', shot: 'overview' },
+      { key: '文件列表', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-zitext': {
+    name: 'ZITEXT Editor',
+    colors: ['#06b6d4', '#0ea5e9'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文件', shot: 'overview' },
+      { key: '编辑器', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'otools-wish-book': {
+    name: 'Wish Book',
+    colors: ['#6366f1', '#22d3ee'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '我的心愿', shot: 'overview' },
+      { key: '奖励规则', shot: 'active' },
+      { key: 'try' },
+    ],
+  },
+  'photopea-editor': {
+    name: 'Photopea',
+    colors: ['#f97316', '#db2777'],
+    releases: '',
+    standalone: false,
+    screenshots: [
+      { key: 'overview', label: 'overview' },
+      { key: 'active', label: 'active' },
+    ],
+    highlights: ['', '', ''],
+    features: [
+      { key: '文件', shot: 'overview' },
+      { key: '图层', shot: 'active' },
+      { key: 'try' },
     ],
   },
 };

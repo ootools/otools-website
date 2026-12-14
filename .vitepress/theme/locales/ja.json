@@ -524,7 +524,9 @@
       ],
       "screens": [
         "接続済みホスト",
-        "SFTP ファイル管理"
+        "SFTP ファイル管理",
+        "ポート転送",
+        "新しい接続"
       ],
       "features": [
         {
@@ -648,7 +650,9 @@
       ],
       "screens": [
         "デバイス一覧",
-        "ミラー画面"
+        "ミラー画面",
+        "ファイルブラウザ",
+        "アプリ管理"
       ],
       "features": [
         {
@@ -1126,6 +1130,2509 @@
         {
           "title": "一括書き出し",
           "desc": "プリセットでまとめ書き出し、サイズも形式も自由に。"
+        }
+      ]
+    },
+    "facepack": {
+      "badge": "OTools plugin",
+      "tagline": "Facepack 表情包，把常用工作装进 OTools 工作台",
+      "sub": "多源表情搜索、空白表情制作和 GIF 快编导出。",
+      "highlights": [
+        "All-in-one meme workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "表情搜索",
+          "desc": "Review and manage 表情搜索 in one place."
+        },
+        {
+          "title": "空白制作",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "搜索示例表情 shows “找到 3 个” without touching real services."
+        }
+      ]
+    },
+    "faith-gongde-plus": {
+      "badge": "OTools plugin",
+      "tagline": "功德+1，把常用工作装进 OTools 工作台",
+      "sub": "选择不同信仰场景，在各自的法器或象征物上点击一次，完成一次本地持久化的功德+1。",
+      "highlights": [
+        "All-in-one merit workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "木鱼",
+          "desc": "Review and manage 木鱼 in one place."
+        },
+        {
+          "title": "祈福",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "敲一下演示木鱼 shows “累计 1” without touching real services."
+        }
+      ]
+    },
+    "gif": {
+      "badge": "OTools plugin",
+      "tagline": "GIF 动图制作，把常用工作装进 OTools 工作台",
+      "sub": "GIF、视频、图片序列导入，逐帧时间线编辑与工程二次导出。",
+      "highlights": [
+        "All-in-one gif workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "项目",
+          "desc": "Review and manage 项目 in one place."
+        },
+        {
+          "title": "素材",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加示例帧 shows “4 帧” without touching real services."
+        }
+      ]
+    },
+    "kelp-qrcode": {
+      "badge": "OTools plugin",
+      "tagline": "海带二维码，把二维码生成装进 OTools 工作台",
+      "sub": "输入一段短文本，生成网页内的二维码预览。",
+      "highlights": [
+        "All-in-one qr workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "编码内容",
+          "desc": "Review and manage 编码内容 in one place."
+        },
+        {
+          "title": "样式",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成演示二维码 shows “otools://demo” without touching real services."
+        }
+      ]
+    },
+    "mind-map-free": {
+      "badge": "OTools plugin",
+      "tagline": "思维导图，把常用工作装进 OTools 工作台",
+      "sub": "开源思维导图，完整官方 UI + 胶囊风格界面，内置「青瓷」主题（釉面开片 + 青花瓷器剪影背景），支持多格式导入导出。",
+      "highlights": [
+        "All-in-one mindmap workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "大纲",
+          "desc": "Review and manage 大纲 in one place."
+        },
+        {
+          "title": "主题",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "插入演示子节点 shows “新想法” without touching real services."
+        }
+      ]
+    },
+    "otools-ai-switch": {
+      "badge": "OTools plugin",
+      "tagline": "AI Switch · AI本地网关，把模型网关装进 OTools 工作台",
+      "sub": "统一管理 AI 账号、模型路由和客户端接入，提供本地 AI 接口、用量统计、MCP 与 Skills 管理。",
+      "highlights": [
+        "All-in-one gateway workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "模型路由",
+          "desc": "Review and manage 模型路由 in one place."
+        },
+        {
+          "title": "连接池",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发送演示请求 shows “200 OK” without touching real services."
+        }
+      ]
+    },
+    "otools-aigv": {
+      "badge": "OTools plugin",
+      "tagline": "AI 漫剧创作，把内容策划装进 OTools 工作台",
+      "sub": "从一句话梗概切出可检查的镜头卡片。",
+      "highlights": [
+        "All-in-one story workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "项目",
+          "desc": "Review and manage 项目 in one place."
+        },
+        {
+          "title": "角色",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成演示分镜 shows “3 个镜头” without touching real services."
+        }
+      ]
+    },
+    "otools-aimp": {
+      "badge": "OTools plugin",
+      "tagline": "公众号AI助手，把常用工作装进 OTools 工作台",
+      "sub": "AI 公众号写作工作台，支持策划、流式生成、去 AI 化和配图。",
+      "highlights": [
+        "All-in-one writer workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "选题策划",
+          "desc": "Review and manage 选题策划 in one place."
+        },
+        {
+          "title": "文章列表",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成示例文章 shows “桌面工作流” without touching real services."
+        }
+      ]
+    },
+    "otools-almanac": {
+      "badge": "OTools plugin",
+      "tagline": "岁纪 · 万年历与倒数日，把日历管理装进 OTools 工作台",
+      "sub": "展示本地固定日期的日历信息。",
+      "highlights": [
+        "All-in-one calendar workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "万年历",
+          "desc": "Review and manage 万年历 in one place."
+        },
+        {
+          "title": "节气",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "查看今日示例 shows “今日宜” without touching real services."
+        }
+      ]
+    },
+    "otools-audio": {
+      "badge": "OTools plugin",
+      "tagline": "AudioLab，把音频处理装进 OTools 工作台",
+      "sub": "音频剪辑与工程。",
+      "highlights": [
+        "All-in-one audio workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "素材库",
+          "desc": "Review and manage 素材库 in one place."
+        },
+        {
+          "title": "轨道",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示音频 shows “播放中” without touching real services."
+        }
+      ]
+    },
+    "otools-cad-viewer": {
+      "badge": "OTools plugin",
+      "tagline": "CAD 查看器，把矢量绘图装进 OTools 工作台",
+      "sub": "在 OTools 中查看 DXF / DWG CAD 图纸，支持矢量解析、DWG 原生预览、缩放、平移和暗色画布。",
+      "highlights": [
+        "All-in-one cad workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "图层",
+          "desc": "Review and manage 图层 in one place."
+        },
+        {
+          "title": "布局",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "切换演示图层 shows “家具层已隐藏” without touching real services."
+        }
+      ]
+    },
+    "otools-cftunnel": {
+      "badge": "OTools plugin",
+      "tagline": "CFTunnel，把常用工作装进 OTools 工作台",
+      "sub": "Cloudflare Tunnel 管理。",
+      "highlights": [
+        "All-in-one tunnel workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "隧道",
+          "desc": "Review and manage 隧道 in one place."
+        },
+        {
+          "title": "公共主机名",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示隧道 shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-clipboard": {
+      "badge": "OTools plugin",
+      "tagline": "剪贴板历史，把剪贴板管理装进 OTools 工作台",
+      "sub": "保存文本与图片剪贴板历史，支持搜索、置顶、暂停，以及通过宿主按需同步。",
+      "highlights": [
+        "All-in-one clipboard workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "历史",
+          "desc": "Review and manage 历史 in one place."
+        },
+        {
+          "title": "收藏",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "固定演示片段 shows “已固定” without touching real services."
+        }
+      ]
+    },
+    "otools-colorpicker": {
+      "badge": "OTools plugin",
+      "tagline": "屏幕取色，把颜色工具装进 OTools 工作台",
+      "sub": "启动即进入原生全屏取色并自动复制，手动打开面板查看色卡、格式和最近颜色。",
+      "highlights": [
+        "All-in-one color workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "取色器",
+          "desc": "Review and manage 取色器 in one place."
+        },
+        {
+          "title": "颜色库",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "取一个演示颜色 shows “#6E9BFF” without touching real services."
+        }
+      ]
+    },
+    "otools-concat": {
+      "badge": "OTools plugin",
+      "tagline": "Concat 剪辑，把时间线编辑装进 OTools 工作台",
+      "sub": "本地优先的快剪视频编辑器：多轨时间线、剪切拼接、变速、文字与滤镜，离线导出 MP4。",
+      "highlights": [
+        "All-in-one timeline workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "素材库",
+          "desc": "Review and manage 素材库 in one place."
+        },
+        {
+          "title": "时间线",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示时间线 shows “00:12” without touching real services."
+        }
+      ]
+    },
+    "otools-compositor": {
+      "badge": "OTools plugin",
+      "tagline": "合成器，把常用工作装进 OTools 工作台",
+      "sub": "切换预置图层，查看合成器画布。",
+      "highlights": [
+        "All-in-one compositor workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "合成",
+          "desc": "Review and manage 合成 in one place."
+        },
+        {
+          "title": "素材",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "预览合成结果 shows “合成预览” without touching real services."
+        }
+      ]
+    },
+    "otools-container": {
+      "badge": "OTools plugin",
+      "tagline": "Podman容器，把常用工作装进 OTools 工作台",
+      "sub": "管理 Podman 容器、镜像、卷、Compose 项目与 OpenClaw 工作区。",
+      "highlights": [
+        "All-in-one containers workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "容器",
+          "desc": "Review and manage 容器 in one place."
+        },
+        {
+          "title": "镜像",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示容器 shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-crop": {
+      "badge": "OTools plugin",
+      "tagline": "截图，把常用工作装进 OTools 工作台",
+      "sub": "截图框选、编辑与导出。",
+      "highlights": [
+        "All-in-one crop workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "框选截图",
+          "desc": "Review and manage 框选截图 in one place."
+        },
+        {
+          "title": "标注",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "框选演示区域 shows “640 × 360” without touching real services."
+        }
+      ]
+    },
+    "otools-cutout": {
+      "badge": "OTools plugin",
+      "tagline": "抠图，把常用工作装进 OTools 工作台",
+      "sub": "基于 macOS Vision API 进行图片抠图，支持拖拽对比原图和透明背景结果。",
+      "highlights": [
+        "All-in-one cutout workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "选择图片",
+          "desc": "Review and manage 选择图片 in one place."
+        },
+        {
+          "title": "原图对比",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "演示去背景 shows “透明背景” without touching real services."
+        }
+      ]
+    },
+    "otools-daymark": {
+      "badge": "OTools plugin",
+      "tagline": "朝夕 · 倒数日，把日历管理装进 OTools 工作台",
+      "sub": "倒数日只保存在当前网页演示实例。",
+      "highlights": [
+        "All-in-one calendar workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "倒数日",
+          "desc": "Review and manage 倒数日 in one place."
+        },
+        {
+          "title": "日历",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加演示倒数日 shows “还有 100 天” without touching real services."
+        }
+      ]
+    },
+    "otools-disk": {
+      "badge": "OTools plugin",
+      "tagline": "蓝鲸磁盘助手，把常用工作装进 OTools 工作台",
+      "sub": "扫描常见开发缓存与大体积目录，支持多路径勾选清理。",
+      "highlights": [
+        "All-in-one disk workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "总览",
+          "desc": "Review and manage 总览 in one place."
+        },
+        {
+          "title": "开发缓存",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "扫描示例目录 shows “缓存扫描完成” without touching real services."
+        }
+      ]
+    },
+    "otools-doudizhu": {
+      "badge": "OTools plugin",
+      "tagline": "斗地主，把卡牌游戏装进 OTools 工作台",
+      "sub": "三人牌局只使用固定的网页样本。",
+      "highlights": [
+        "All-in-one game-card workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "牌桌",
+          "desc": "Review and manage 牌桌 in one place."
+        },
+        {
+          "title": "记牌器",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发一局演示牌 shows “叫地主” without touching real services."
+        }
+      ]
+    },
+    "otools-download": {
+      "badge": "OTools plugin",
+      "tagline": "下载器，把常用工作装进 OTools 工作台",
+      "sub": "支持 ed2k/bt/m3u8/网页视频解析选择下载的多协议下载器。",
+      "highlights": [
+        "All-in-one download workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "全部任务",
+          "desc": "Review and manage 全部任务 in one place."
+        },
+        {
+          "title": "下载中",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加演示下载 shows “demo-video.mp4” without touching real services."
+        }
+      ]
+    },
+    "otools-draftcalc": {
+      "badge": "OTools plugin",
+      "tagline": "稿纸计算器，把算式验算装进 OTools 工作台",
+      "sub": "稿纸上手写算式自动识别计算：四则、分数、乘方、根号，写完等号即出结果，验算自动打分。",
+      "highlights": [
+        "All-in-one calc workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "稿纸",
+          "desc": "Review and manage 稿纸 in one place."
+        },
+        {
+          "title": "算式",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "验算演示算式 shows “12” without touching real services."
+        }
+      ]
+    },
+    "otools-easel": {
+      "badge": "OTools plugin",
+      "tagline": "Easel 内容工坊，把常用工作装进 OTools 工作台",
+      "sub": "画像驱动的社媒内容工作台（移植自 ZJU-REAL/Easel）：账号画像、技能库与发现/策划/创作对话，一条工作流做到成稿。",
+      "highlights": [
+        "All-in-one content workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "账号画像",
+          "desc": "Review and manage 账号画像 in one place."
+        },
+        {
+          "title": "选题",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成示例选题 shows “桌面工作流” without touching real services."
+        }
+      ]
+    },
+    "otools-easywsl": {
+      "badge": "OTools plugin",
+      "tagline": "轻羽 EasyWSL，把虚拟机管理装进 OTools 工作台",
+      "sub": "独立原生插件：在 Windows 上管理 WSL 发行版、.wslconfig 与常用命令。",
+      "highlights": [
+        "All-in-one vm workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "发行版",
+          "desc": "Review and manage 发行版 in one place."
+        },
+        {
+          "title": "资源配置",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示发行版 shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-excalidraw": {
+      "badge": "OTools plugin",
+      "tagline": "Excalidraw，把常用工作装进 OTools 工作台",
+      "sub": "在 OTools 中直接打开 Excalidraw 白板，并提供外部打开与快速刷新入口。",
+      "highlights": [
+        "All-in-one whiteboard workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "选择",
+          "desc": "Review and manage 选择 in one place."
+        },
+        {
+          "title": "矩形",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加演示矩形 shows “新矩形” without touching real services."
+        }
+      ]
+    },
+    "otools-fanyi": {
+      "badge": "OTools plugin",
+      "tagline": "翻译集合，把常用工作装进 OTools 工作台",
+      "sub": "九大在线翻译入口：顶部标签切换、站点开关配置；百度/搜狗/必应支持预填，其他站提供手动粘贴及浏览器兜底。",
+      "highlights": [
+        "All-in-one translate workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "聚合翻译",
+          "desc": "Review and manage 聚合翻译 in one place."
+        },
+        {
+          "title": "收藏",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "演示翻译 shows “桌面工具，随手打开。” without touching real services."
+        }
+      ]
+    },
+    "otools-feixingqi": {
+      "badge": "OTools plugin",
+      "tagline": "飞行棋，把棋牌对局装进 OTools 工作台",
+      "sub": "骰子和棋子移动均为本地固定演示。",
+      "highlights": [
+        "All-in-one boardgame workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "棋盘",
+          "desc": "Review and manage 棋盘 in one place."
+        },
+        {
+          "title": "玩家",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "掷演示骰子 shows “前进 3 格” without touching real services."
+        }
+      ]
+    },
+    "otools-figcraft": {
+      "badge": "OTools plugin",
+      "tagline": "FigCraft 设计，把版面设计装进 OTools 工作台",
+      "sub": "FigCraft（开源、纯 Rust 重写的 Figma 式界面设计工具）的 OTools 插件版：画布、自动布局、组件与变体、矢量网络、样式与变量、原型，以及 .figcraft / .fig / SVG 导入与导出。",
+      "highlights": [
+        "All-in-one design workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "画布",
+          "desc": "Review and manage 画布 in one place."
+        },
+        {
+          "title": "组件",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "插入演示组件 shows “按钮组件” without touching real services."
+        }
+      ]
+    },
+    "otools-fileshare": {
+      "badge": "OTools plugin",
+      "tagline": "文件共享，把文件管理装进 OTools 工作台",
+      "sub": "局域网文件互传：手机浏览器免装直连，断点续传满速下载，支持文件夹打包、文本分享与上传。",
+      "highlights": [
+        "All-in-one files workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文件",
+          "desc": "Review and manage 文件 in one place."
+        },
+        {
+          "title": "分享",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "创建演示分享 shows “分享链接” without touching real services."
+        }
+      ]
+    },
+    "otools-fishing": {
+      "badge": "OTools plugin",
+      "tagline": "深海渔场，把常用工作装进 OTools 工作台",
+      "sub": "在固定鱼池里完成一次轻量互动。",
+      "highlights": [
+        "All-in-one fishing workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "渔场",
+          "desc": "Review and manage 渔场 in one place."
+        },
+        {
+          "title": "鱼篓",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "投掷演示鱼饵 shows “钓到 1 条鱼” without touching real services."
+        }
+      ]
+    },
+    "otools-gomoku": {
+      "badge": "OTools plugin",
+      "tagline": "五子棋，把棋牌对局装进 OTools 工作台",
+      "sub": "在九路棋盘上落一枚示例棋子。",
+      "highlights": [
+        "All-in-one boardgame workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "棋盘",
+          "desc": "Review and manage 棋盘 in one place."
+        },
+        {
+          "title": "对局",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "落下演示棋子 shows “AI 思考” without touching real services."
+        }
+      ]
+    },
+    "otools-github": {
+      "badge": "OTools plugin",
+      "tagline": "GitHub 仓库管理，把社区阅读装进 OTools 工作台",
+      "sub": "用 GitHub 官方 API 浏览公开仓库排行榜、检索仓库、管理自己的仓库；支持 OAuth 设备流登录、README 与文件树查看、Issue 浏览。",
+      "highlights": [
+        "All-in-one community workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "热门仓库",
+          "desc": "Review and manage 热门仓库 in one place."
+        },
+        {
+          "title": "代码",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开演示仓库 shows “README.md” without touching real services."
+        }
+      ]
+    },
+    "otools-http": {
+      "badge": "OTools plugin",
+      "tagline": "蓝鲸 HTTP，把常用工作装进 OTools 工作台",
+      "sub": "HTTP 请求调试与收藏夹式树形管理。",
+      "highlights": [
+        "All-in-one request workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "请求集合",
+          "desc": "Review and manage 请求集合 in one place."
+        },
+        {
+          "title": "环境变量",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发送演示请求 shows “200 OK” without touching real services."
+        }
+      ]
+    },
+    "otools-idescriptor": {
+      "badge": "OTools plugin",
+      "tagline": "iDescriptor 设备管家，把设备管理装进 OTools 工作台",
+      "sub": "展示预置设备信息，不读取 USB 或系统硬件。",
+      "highlights": [
+        "All-in-one device workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "设备",
+          "desc": "Review and manage 设备 in one place."
+        },
+        {
+          "title": "硬件",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "扫描演示设备 shows “1 台设备” without touching real services."
+        }
+      ]
+    },
+    "otools-idphoto": {
+      "badge": "OTools plugin",
+      "tagline": "水母证件照，把常用工作装进 OTools 工作台",
+      "sub": "证件照抠图、排版、打印与导出。",
+      "highlights": [
+        "All-in-one portrait workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "证件照",
+          "desc": "Review and manage 证件照 in one place."
+        },
+        {
+          "title": "换底色",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成演示排版 shows “一寸 · 8 张” without touching real services."
+        }
+      ]
+    },
+    "otools-image-tools": {
+      "badge": "OTools plugin",
+      "tagline": "轻图工坊，把常用工作装进 OTools 工作台",
+      "sub": "对色块示意图执行一次本地预览处理。",
+      "highlights": [
+        "All-in-one image workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "图片",
+          "desc": "Review and manage 图片 in one place."
+        },
+        {
+          "title": "批处理",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "处理演示图片 shows “处理完成” without touching real services."
+        }
+      ]
+    },
+    "otools-imagehost": {
+      "badge": "OTools plugin",
+      "tagline": "图床，把文件管理装进 OTools 工作台",
+      "sub": "多图床上传与管理：匿名免费图床、Imgur/SM.MS/GitHub，以及自建阿里云 OSS、腾讯云 COS、七牛云、AWS S3 兼容存储。",
+      "highlights": [
+        "All-in-one files workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "上传",
+          "desc": "Review and manage 上传 in one place."
+        },
+        {
+          "title": "图床配置",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "上传演示图片 shows “Markdown 链接” without touching real services."
+        }
+      ]
+    },
+    "otools-jimao": {
+      "badge": "OTools plugin",
+      "tagline": "几猫港区 · 国产3A大作，把卡牌游戏装进 OTools 工作台",
+      "sub": "查看固定的港区地图和任务卡。",
+      "highlights": [
+        "All-in-one game-card workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "港区",
+          "desc": "Review and manage 港区 in one place."
+        },
+        {
+          "title": "任务",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开演示港区 shows “港区地图” without touching real services."
+        }
+      ]
+    },
+    "otools-kakatie": {
+      "badge": "OTools plugin",
+      "tagline": "咔咔贴，把图片处理装进 OTools 工作台",
+      "sub": "咔咔贴是一台装进 OTools 的大头贴机：真实摄像头取景、单拍定格，套上内置的真实透明相框即刻成片，照片只存本机、不上传。",
+      "highlights": [
+        "All-in-one photo workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "取景器",
+          "desc": "Review and manage 取景器 in one place."
+        },
+        {
+          "title": "相框",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "拍摄演示大头贴 shows “相框已套用” without touching real services."
+        }
+      ]
+    },
+    "otools-live": {
+      "badge": "OTools plugin",
+      "tagline": "人体保养中心，把日历管理装进 OTools 工作台",
+      "sub": "把喝水、护眼、吃药这些反复发生的小事管起来：循环或定点提醒、打卡与今日统计、桌面迷你窗，以及到点前居中的自定义提醒窗。",
+      "highlights": [
+        "All-in-one calendar workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "今日计划",
+          "desc": "Review and manage 今日计划 in one place."
+        },
+        {
+          "title": "提醒",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "完成喝水打卡 shows “已打卡” without touching real services."
+        }
+      ]
+    },
+    "otools-lingchat": {
+      "badge": "OTools plugin",
+      "tagline": "灵伴 AI 助手，把AI 对话装进 OTools 工作台",
+      "sub": "基于 LingChat 的独立桌宠助手，使用 Otools AI 与授权的插件数据。",
+      "highlights": [
+        "All-in-one chat workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "陪伴",
+          "desc": "Review and manage 陪伴 in one place."
+        },
+        {
+          "title": "对话",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发送演示消息 shows “示例回答” without touching real services."
+        }
+      ]
+    },
+    "otools-linuxdo": {
+      "badge": "OTools plugin",
+      "tagline": "L 站社区，把社区阅读装进 OTools 工作台",
+      "sub": "匿名浏览 LINUX DO（linux.do）分类、最新、热门与精选主题及回复；被 Cloudflare 盾拦截时可用自己浏览器的 cf_clearance 自救。",
+      "highlights": [
+        "All-in-one community workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "最新",
+          "desc": "Review and manage 最新 in one place."
+        },
+        {
+          "title": "分类",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开示例主题 shows “Linux.do” without touching real services."
+        }
+      ]
+    },
+    "otools-localsend": {
+      "badge": "OTools plugin",
+      "tagline": "LocalSend · 局域网互传，把文件互传装进 OTools 工作台",
+      "sub": "展示固定的局域网设备发现结果。",
+      "highlights": [
+        "All-in-one transfer workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "附近设备",
+          "desc": "Review and manage 附近设备 in one place."
+        },
+        {
+          "title": "发送",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发现演示设备 shows “2 台设备” without touching real services."
+        }
+      ]
+    },
+    "otools-mac-helper": {
+      "badge": "OTools plugin",
+      "tagline": "Mac 助手，把常用工作装进 OTools 工作台",
+      "sub": "聚合鼠标滚轮反转、风扇能力探测、电池健康与充电管理入口的 macOS 助手。",
+      "highlights": [
+        "All-in-one mac workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "概览",
+          "desc": "Review and manage 概览 in one place."
+        },
+        {
+          "title": "滚轮",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "切换演示滚轮方向 shows “已反转” without touching real services."
+        }
+      ]
+    },
+    "otools-markdown": {
+      "badge": "OTools plugin",
+      "tagline": "海草 Markdown，把常用工作装进 OTools 工作台",
+      "sub": "Markdown 编辑与文档树。",
+      "highlights": [
+        "All-in-one markdown workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文档树",
+          "desc": "Review and manage 文档树 in one place."
+        },
+        {
+          "title": "README.md",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "切换演示预览 shows “阅读模式” without touching real services."
+        }
+      ]
+    },
+    "otools-microvm": {
+      "badge": "OTools plugin",
+      "tagline": "轻量虚拟机，把虚拟机管理装进 OTools 工作台",
+      "sub": "轻量 microVM：本地运行 Linux 工作负载、存储卷与 OpenClaw 网关。",
+      "highlights": [
+        "All-in-one vm workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "虚拟机",
+          "desc": "Review and manage 虚拟机 in one place."
+        },
+        {
+          "title": "存储卷",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示 microVM shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-nav": {
+      "badge": "OTools plugin",
+      "tagline": "沙丁鱼导航，把常用工作装进 OTools 工作台",
+      "sub": "本地书签与分类管理，支持浏览器导入与 AI 整理。",
+      "highlights": [
+        "All-in-one bookmarks workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "全部书签",
+          "desc": "Review and manage 全部书签 in one place."
+        },
+        {
+          "title": "开发文档",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加演示书签 shows “Vue 文档” without touching real services."
+        }
+      ]
+    },
+    "otools-ngork": {
+      "badge": "OTools plugin",
+      "tagline": "Ngork，把常用工作装进 OTools 工作台",
+      "sub": "内网穿透与隧道。",
+      "highlights": [
+        "All-in-one tunnel workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "隧道列表",
+          "desc": "Review and manage 隧道列表 in one place."
+        },
+        {
+          "title": "域名映射",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示映射 shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-notes": {
+      "badge": "OTools plugin",
+      "tagline": "便笺，把常用工作装进 OTools 工作台",
+      "sub": "可独立拖动和缩放的桌面便笺，支持文字、待办清单、置顶和自动保存。",
+      "highlights": [
+        "All-in-one notes workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "全部便笺",
+          "desc": "Review and manage 全部便笺 in one place."
+        },
+        {
+          "title": "文字",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "新增演示便笺 shows “新便笺” without touching real services."
+        }
+      ]
+    },
+    "otools-ollama": {
+      "badge": "OTools plugin",
+      "tagline": "Ollama，把AI 对话装进 OTools 工作台",
+      "sub": "本地 Ollama 模型管理、下载和对话工作台。",
+      "highlights": [
+        "All-in-one chat workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "本地模型",
+          "desc": "Review and manage 本地模型 in one place."
+        },
+        {
+          "title": "对话记录",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发送演示消息 shows “示例回答” without touching real services."
+        }
+      ]
+    },
+    "otools-os-helper": {
+      "badge": "OTools plugin",
+      "tagline": "系统助手，把常用工作装进 OTools 工作台",
+      "sub": "跨平台系统助手，支持垃圾清理、启动项巡检和状态栏实时指标配置。",
+      "highlights": [
+        "All-in-one os workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "垃圾清理",
+          "desc": "Review and manage 垃圾清理 in one place."
+        },
+        {
+          "title": "启动项",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "巡检演示启动项 shows “巡检完成” without touching real services."
+        }
+      ]
+    },
+    "otools-pakcap": {
+      "badge": "OTools plugin",
+      "tagline": "Pakcap，把常用工作装进 OTools 工作台",
+      "sub": "HTTPS 抓包与证书。",
+      "highlights": [
+        "All-in-one capture workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "会话列表",
+          "desc": "Review and manage 会话列表 in one place."
+        },
+        {
+          "title": "HTTPS 证书",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "开始模拟抓包 shows “GET /api/plugins” without touching real services."
+        }
+      ]
+    },
+    "otools-period": {
+      "badge": "OTools plugin",
+      "tagline": "月汐 · 经期管理，把日历管理装进 OTools 工作台",
+      "sub": "周期记录只保存到当前网页实例。",
+      "highlights": [
+        "All-in-one calendar workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "周期",
+          "desc": "Review and manage 周期 in one place."
+        },
+        {
+          "title": "日历",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "记录演示周期 shows “已记录” without touching real services."
+        }
+      ]
+    },
+    "otools-photocraft": {
+      "badge": "OTools plugin",
+      "tagline": "PhotoCraft，把图片处理装进 OTools 工作台",
+      "sub": "PhotoCraft（开源、纯 Rust 重写的 Photoshop 式图像编辑器）的 OTools 插件版：图层、选区、画笔、调整与滤镜、文字、矢量形状，以及 PSD/PNG/JPEG/RAW 等格式读写。",
+      "highlights": [
+        "All-in-one photo workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "图层",
+          "desc": "Review and manage 图层 in one place."
+        },
+        {
+          "title": "滤镜",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "应用演示滤镜 shows “滤镜已应用” without touching real services."
+        }
+      ]
+    },
+    "otools-pic-collage": {
+      "badge": "OTools plugin",
+      "tagline": "拼图，把常用工作装进 OTools 工作台",
+      "sub": "拼图工具，25 款可视化模板、拖拽换图、间距/圆角/留白可调，支持渐变与背景图、深色模式和多倍率导出。",
+      "highlights": [
+        "All-in-one collage workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "模板",
+          "desc": "Review and manage 模板 in one place."
+        },
+        {
+          "title": "素材",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "切换演示布局 shows “三联布局” without touching real services."
+        }
+      ]
+    },
+    "otools-portkill": {
+      "badge": "OTools plugin",
+      "tagline": "虎鲸端口检测，把常用工作装进 OTools 工作台",
+      "sub": "按端口或进程名筛选监听进程，支持结束占用端口的进程。",
+      "highlights": [
+        "All-in-one ports workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "监听端口",
+          "desc": "Review and manage 监听端口 in one place."
+        },
+        {
+          "title": "常用端口",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "扫描演示端口 shows “5173” without touching real services."
+        }
+      ]
+    },
+    "otools-princess": {
+      "badge": "OTools plugin",
+      "tagline": "公主换装乐园，把常用工作装进 OTools 工作台",
+      "sub": "给 3-8 岁孩子的公主换装游戏：50 位主题公主、118 件独立造型部件，发型/礼服/上衣/头饰/道具分层自由搭配，实时预览、套装加成、转盘抽奖、相册收藏。",
+      "highlights": [
+        "All-in-one dressup workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "衣橱",
+          "desc": "Review and manage 衣橱 in one place."
+        },
+        {
+          "title": "搭配",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "换上演示礼服 shows “礼服” without touching real services."
+        }
+      ]
+    },
+    "otools-puter-video": {
+      "badge": "OTools plugin",
+      "tagline": "视频剪辑，把时间线编辑装进 OTools 工作台",
+      "sub": "Video Studio（HeyPuter/everything 的多轨视频剪辑器）的 OTools 插件版：时间线剪辑、字幕、特效、转场、调色、关键帧与硬件加速导出。工程与素材是本机目录里的普通文件，不走任何云账号。",
+      "highlights": [
+        "All-in-one timeline workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "素材",
+          "desc": "Review and manage 素材 in one place."
+        },
+        {
+          "title": "时间线",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示时间线 shows “00:12” without touching real services."
+        }
+      ]
+    },
+    "otools-rates": {
+      "badge": "OTools plugin",
+      "tagline": "汇澜 · 实时汇率换算，把常用工作装进 OTools 工作台",
+      "sub": "使用固定汇率展示金额换算。",
+      "highlights": [
+        "All-in-one rates workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "汇率",
+          "desc": "Review and manage 汇率 in one place."
+        },
+        {
+          "title": "换算",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "换算演示汇率 shows “¥ 7.24” without touching real services."
+        }
+      ]
+    },
+    "otools-recording": {
+      "badge": "OTools plugin",
+      "tagline": "屏幕录制，把常用工作装进 OTools 工作台",
+      "sub": "One-click region recording with a remembered selection, plus screen and camera recording with editable follow zoom, click effects and backgrounds.",
+      "highlights": [
+        "All-in-one recording workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "区域录制",
+          "desc": "Review and manage 区域录制 in one place."
+        },
+        {
+          "title": "屏幕",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "开始模拟录制 shows “录制中” without touching real services."
+        }
+      ]
+    },
+    "otools-regex": {
+      "badge": "OTools plugin",
+      "tagline": "正则工具箱，把正则测试装进 OTools 工作台",
+      "sub": "在固定文本上运行安全的正则预览。",
+      "highlights": [
+        "All-in-one regex workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "テスター",
+        "定型ライブラリ",
+        "置換",
+        "一括検証",
+        "名前付きグループ"
+      ],
+      "features": [
+        {
+          "title": "リアルタイム検証",
+          "desc": "正規表現を入力すると一致箇所をハイライトし、キャプチャグループを展開します。"
+        },
+        {
+          "title": "定型ライブラリ",
+          "desc": "メール・電話番号などの定型表現をカテゴリ別に収録、ワンクリックで読み込み。"
+        },
+        {
+          "title": "置換プレビュー",
+          "desc": "ネイティブな $1 / $<name> 構文で、コピー前に結果をプレビュー。"
+        },
+        {
+          "title": "一括検証",
+          "desc": "行単位で ✓/✗ 表示と集計、失敗行をまとめてコピー。"
+        },
+        {
+          "title": "ローカルサンプル",
+          "desc": "デモデータは固定のローカルサンプル。外部サービスやファイルアクセスは行いません。"
+        }
+      ]
+    },
+    "otools-releasehub": {
+      "badge": "OTools plugin",
+      "tagline": "追新，把常用工作装进 OTools 工作台",
+      "sub": "GitHub 软件更新中心：订阅发行、更新检查、下载与版本管理、Stars、仓库和动态；不含 AI 功能。",
+      "highlights": [
+        "All-in-one release workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "仓库",
+          "desc": "Review and manage 仓库 in one place."
+        },
+        {
+          "title": "版本",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "检查演示更新 shows “v1.2.0” without touching real services."
+        }
+      ]
+    },
+    "otools-rscode": {
+      "badge": "OTools plugin",
+      "tagline": "RSCode 代码编辑器，把文本编辑装进 OTools 工作台",
+      "sub": "SideX 工作台的 OTools 独立插件版：基于 VS Code workbench 与 Monaco 编辑器，支持原生文件系统读写、多标签编辑、语法高亮、全局搜索与命令面板。终端、扩展宿主、LSP/DAP 与本地 AI Agent 等依赖原生后端的能力在插件版中降级。",
+      "highlights": [
+        "All-in-one editor workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文件树",
+          "desc": "Review and manage 文件树 in one place."
+        },
+        {
+          "title": "编辑器",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开演示代码 shows “已打开” without touching real services."
+        }
+      ]
+    },
+    "otools-remotecrl": {
+      "badge": "OTools plugin",
+      "tagline": "RemoteCtrl，把常用工作装进 OTools 工作台",
+      "sub": "远程桌面控制、剪贴板同步与文件传输。",
+      "highlights": [
+        "All-in-one remote workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "连接",
+          "desc": "Review and manage 连接 in one place."
+        },
+        {
+          "title": "受控端",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "发起演示连接 shows “已连接” without touching real services."
+        }
+      ]
+    },
+    "otools-reqwall": {
+      "badge": "OTools plugin",
+      "tagline": "需求墙，把常用工作装进 OTools 工作台",
+      "sub": "支持发布需求、展示需求列表和对需求 +1 的轻量需求墙插件。",
+      "highlights": [
+        "All-in-one requests workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "全部需求",
+          "desc": "Review and manage 全部需求 in one place."
+        },
+        {
+          "title": "功能",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "支持这个演示需求 shows “13” without touching real services."
+        }
+      ]
+    },
+    "otools-resume-helper": {
+      "badge": "OTools plugin",
+      "tagline": "简历助手，把常用工作装进 OTools 工作台",
+      "sub": "收集候选人信息、项目经历与仓库分析，并生成简历风格草案的简历助手。",
+      "highlights": [
+        "All-in-one resume workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "个人信息",
+          "desc": "Review and manage 个人信息 in one place."
+        },
+        {
+          "title": "求职意向",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成示例简历 shows “项目经历” without touching real services."
+        }
+      ]
+    },
+    "otools-screendraw": {
+      "badge": "OTools plugin",
+      "tagline": "屏幕标注，把常用工作装进 OTools 工作台",
+      "sub": "快捷键或托盘一键唤起全屏透明标注层，画笔、荧光笔、图形、激光笔直接在任意应用上作画，支持点击穿透、白板模式与标注截图复制。",
+      "highlights": [
+        "All-in-one annotate workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "画笔",
+          "desc": "Review and manage 画笔 in one place."
+        },
+        {
+          "title": "形状",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "添加演示标注 shows “2 个标注” without touching real services."
+        }
+      ]
+    },
+    "otools-seal-play": {
+      "badge": "OTools plugin",
+      "tagline": "电子印章，把常用工作装进 OTools 工作台",
+      "sub": "生成公司章、合同章、个人印章等电子印章，并导出 PNG 或 SVG。",
+      "highlights": [
+        "All-in-one seal workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "公司章",
+          "desc": "Review and manage 公司章 in one place."
+        },
+        {
+          "title": "合同章",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成演示印章 shows “印章预览” without touching real services."
+        }
+      ]
+    },
+    "otools-snake": {
+      "badge": "OTools plugin",
+      "tagline": "贪吃蛇，把常用工作装进 OTools 工作台",
+      "sub": "用按钮推进固定的贪吃蛇演示。",
+      "highlights": [
+        "All-in-one snake workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "游戏",
+          "desc": "Review and manage 游戏 in one place."
+        },
+        {
+          "title": "体感",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "开始演示游戏 shows “得分 10” without touching real services."
+        }
+      ]
+    },
+    "otools-soundcraft": {
+      "badge": "OTools plugin",
+      "tagline": "SoundCraft，把音频处理装进 OTools 工作台",
+      "sub": "SoundCraft（开源、纯 Rust 重写的 Pro Tools 式数字音频工作站）的 OTools 插件版：多轨编辑、混音、MIDI、合成器与效果器插件，会话以单个 .scraftz 包存取。",
+      "highlights": [
+        "All-in-one audio workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "工程",
+          "desc": "Review and manage 工程 in one place."
+        },
+        {
+          "title": "多轨",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示工程 shows “播放中” without touching real services."
+        }
+      ]
+    },
+    "otools-spacelens": {
+      "badge": "OTools plugin",
+      "tagline": "空间透镜，把磁盘整理装进 OTools 工作台",
+      "sub": "SpaceSniffer 式磁盘空间分析：树图实时呈现文件夹与文件大小，支持下钻、打开文件夹与分类筛选。",
+      "highlights": [
+        "All-in-one space workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "总览",
+          "desc": "Review and manage 总览 in one place."
+        },
+        {
+          "title": "树图",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "扫描演示磁盘 shows “已扫描” without touching real services."
+        }
+      ]
+    },
+    "otools-sslgo": {
+      "badge": "OTools plugin",
+      "tagline": "SSL 证书，把常用工作装进 OTools 工作台",
+      "sub": "TLS/证书与本地代理调试。",
+      "highlights": [
+        "All-in-one certificate workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "证书列表",
+          "desc": "Review and manage 证书列表 in one place."
+        },
+        {
+          "title": "ACME 账户",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "签发演示证书 shows “demo.otools.test” without touching real services."
+        }
+      ]
+    },
+    "otools-starfish": {
+      "badge": "OTools plugin",
+      "tagline": "海星工具箱，把常用工作装进 OTools 工作台",
+      "sub": "时间戳、图片压缩/转换、二维码、加解密等常用小工具。",
+      "highlights": [
+        "All-in-one toolbox workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "JSON",
+          "desc": "Review and manage json in one place."
+        },
+        {
+          "title": "Base64",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "格式化演示 JSON shows “格式化完成” without touching real services."
+        }
+      ]
+    },
+    "otools-stock": {
+      "badge": "OTools plugin",
+      "tagline": "股票工作台，把常用工作装进 OTools 工作台",
+      "sub": "A股为主，兼顾港股和美股：自选分组、行情刷新、分时K线、价格提醒与本地持股记账。",
+      "highlights": [
+        "All-in-one stock workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "自选",
+          "desc": "Review and manage 自选 in one place."
+        },
+        {
+          "title": "行情",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "刷新演示行情 shows “自选股 3” without touching real services."
+        }
+      ]
+    },
+    "otools-tangshi": {
+      "badge": "OTools plugin",
+      "tagline": "诗笺 · 唐诗三百首，把常用工作装进 OTools 工作台",
+      "sub": "从固定诗库切换一首古诗。",
+      "highlights": [
+        "All-in-one poem workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "诗库",
+          "desc": "Review and manage 诗库 in one place."
+        },
+        {
+          "title": "随机",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "抽取一首演示唐诗 shows “静夜思” without touching real services."
+        }
+      ]
+    },
+    "otools-toonflow": {
+      "badge": "OTools plugin",
+      "tagline": "Toonflow 短剧工坊，把内容策划装进 OTools 工作台",
+      "sub": "AI 短剧 / 漫剧创作：无限画布、剧本与分镜、角色场景资产、图像与视频生成。内置服务端，离线可用。",
+      "highlights": [
+        "All-in-one story workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "项目",
+          "desc": "Review and manage 项目 in one place."
+        },
+        {
+          "title": "剧本",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成演示分镜 shows “3 个镜头” without touching real services."
+        }
+      ]
+    },
+    "otools-tts": {
+      "badge": "OTools plugin",
+      "tagline": "BelugaTTS，把常用工作装进 OTools 工作台",
+      "sub": "文本转语音与音色管理。",
+      "highlights": [
+        "All-in-one speech workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文本转语音",
+          "desc": "Review and manage 文本转语音 in one place."
+        },
+        {
+          "title": "音色库",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "生成示例波形 shows “波形预览” without touching real services."
+        }
+      ]
+    },
+    "otools-uniplayer": {
+      "badge": "OTools plugin",
+      "tagline": "UniPlayer 播放器，把媒体播放装进 OTools 工作台",
+      "sub": "在 OTools 标签页播放本地视频，独立实例、续播与音轨字幕。",
+      "highlights": [
+        "All-in-one player workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "媒体库",
+          "desc": "Review and manage 媒体库 in one place."
+        },
+        {
+          "title": "播放列表",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示视频 shows “播放中” without touching real services."
+        }
+      ]
+    },
+    "otools-v2ex": {
+      "badge": "OTools plugin",
+      "tagline": "V2EX 社区，把社区阅读装进 OTools 工作台",
+      "sub": "浏览 V2EX 节点与最新、最热主题；用 Personal Access Token 登录后可看提醒与个人资料。",
+      "highlights": [
+        "All-in-one community workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "节点",
+          "desc": "Review and manage 节点 in one place."
+        },
+        {
+          "title": "主题",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开示例主题 shows “V2EX” without touching real services."
+        }
+      ]
+    },
+    "otools-vm": {
+      "badge": "OTools plugin",
+      "tagline": "虚拟机，把虚拟机管理装进 OTools 工作台",
+      "sub": "在 Apple 芯片上跑 Windows 与 Linux 桌面虚拟机，共享目录、剪贴板、窗口自适应分辨率。",
+      "highlights": [
+        "All-in-one vm workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "虚拟机",
+          "desc": "Review and manage 虚拟机 in one place."
+        },
+        {
+          "title": "快照",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "启动演示虚拟机 shows “运行中” without touching real services."
+        }
+      ]
+    },
+    "otools-weiqi": {
+      "badge": "OTools plugin",
+      "tagline": "围棋，把棋牌对局装进 OTools 工作台",
+      "sub": "在九路棋盘上进行一步网页演示。",
+      "highlights": [
+        "All-in-one boardgame workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "棋盘",
+          "desc": "Review and manage 棋盘 in one place."
+        },
+        {
+          "title": "对局",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "落下演示棋子 shows “AI 思考” without touching real services."
+        }
+      ]
+    },
+    "otools-xiangqi": {
+      "badge": "OTools plugin",
+      "tagline": "中国象棋，把棋牌对局装进 OTools 工作台",
+      "sub": "移动固定棋子并切换回合提示。",
+      "highlights": [
+        "All-in-one boardgame workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "棋盘",
+          "desc": "Review and manage 棋盘 in one place."
+        },
+        {
+          "title": "对局",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "走一步演示棋 shows “红方回合” without touching real services."
+        }
+      ]
+    },
+    "otools-yoyomusic": {
+      "badge": "OTools plugin",
+      "tagline": "悠悠乐听，把音乐播放装进 OTools 工作台",
+      "sub": "本地音乐播放器：曲库/歌单/歌词/桌面歌词/9 种音频可视化/均衡器",
+      "highlights": [
+        "All-in-one music workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "音乐库",
+          "desc": "Review and manage 音乐库 in one place."
+        },
+        {
+          "title": "歌词",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "播放演示歌曲 shows “播放中” without touching real services."
+        }
+      ]
+    },
+    "otools-ziplark": {
+      "badge": "OTools plugin",
+      "tagline": "Ziplark 压缩管理，把常用工作装进 OTools 工作台",
+      "sub": "Ziplark 归档引擎的 OTools 插件版：ZIP / RAR5 / 7z / tar / ISO / DEB / RPM / CAB / PKG 等格式的查看、预览、校验、解压与创建，支持 AES-256、分卷、多卷 RAR、归档比较与哈希。归档运算全部在插件原生库本地完成，文件选择走宿主 SDK 的页面内文件树，完全离线。",
+      "highlights": [
+        "All-in-one archive workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "归档",
+          "desc": "Review and manage 归档 in one place."
+        },
+        {
+          "title": "文件列表",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "解压演示归档 shows “解包完成” without touching real services."
+        }
+      ]
+    },
+    "otools-zitext": {
+      "badge": "OTools plugin",
+      "tagline": "ZITEXT 编辑器，把文本编辑装进 OTools 工作台",
+      "sub": "ZITEXT Editor 的 OTools 插件版：Monaco 多标签编辑器、80+ 语言高亮、分屏、查找替换、文件比较、大文件日志查看器、JSON/XML/YAML 与文本数据工具。记住上次打开的标签页，侧栏可同时挂多个文件夹，选择框默认隐藏 .git/.env 等隐藏项。文件通过宿主读写本机磁盘，完全离线。",
+      "highlights": [
+        "All-in-one editor workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文件",
+          "desc": "Review and manage 文件 in one place."
+        },
+        {
+          "title": "编辑器",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开演示文档 shows “已打开” without touching real services."
+        }
+      ]
+    },
+    "otools-wish-book": {
+      "badge": "OTools plugin",
+      "tagline": "心愿存折，把目标管理装进 OTools 工作台",
+      "sub": "心愿存折：八种贴纸、八色彩色星与金银钻石星、逐颗金币音效、组合跨页兑换、预设加星规则、历史追溯、成长统计、A4 奖状及本地语音播报，支持本机和云端存档。",
+      "highlights": [
+        "All-in-one wish workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "我的心愿",
+          "desc": "Review and manage 我的心愿 in one place."
+        },
+        {
+          "title": "奖励规则",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "点亮演示星星 shows “获得 1 颗星” without touching real services."
+        }
+      ]
+    },
+    "photopea-editor": {
+      "badge": "OTools plugin",
+      "tagline": "在线PS，把图片处理装进 OTools 工作台",
+      "sub": "展示网页图像编辑器的画布和图层。",
+      "highlights": [
+        "All-in-one photo workspace",
+        "Local sample data, safe to explore",
+        "Open in tabs or as a standalone window"
+      ],
+      "screens": [
+        "Overview",
+        "After action"
+      ],
+      "features": [
+        {
+          "title": "文件",
+          "desc": "Review and manage 文件 in one place."
+        },
+        {
+          "title": "图层",
+          "desc": "Complete a task with guided, visible feedback."
+        },
+        {
+          "title": "Try with local samples",
+          "desc": "打开演示画布 shows “画布已就绪” without touching real services."
         }
       ]
     }

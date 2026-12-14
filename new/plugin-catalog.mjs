@@ -47,7 +47,6 @@ export const pluginCatalog = [
   {"packid": "otools-idphoto", "label": "水母证件照", "short": "ID Photo", "logo": "/plugin-logos/otools-idphoto.svg", "keys": ["idphoto", "passport", "photo", "print", "portrait"]},
   {"packid": "otools-image-tools", "label": "轻图工坊", "short": "Image Tools", "logo": "/new/plugin-logos/otools-image-tools.svg"},
   {"packid": "otools-imagehost", "label": "图床", "short": "ImageHost", "logo": "/new/plugin-logos/otools-imagehost.svg", "keys": ["图床", "图片上传", "免费图床", "OSS", "COS", "七牛", "S3", "markdown"]},
-  {"packid": "otools-imgup", "label": "PicBed 图床", "short": "PicBed 图床", "logo": "/new/plugin-logos/otools-imgup.svg", "keys": ["picbed", "图床", "oss", "s3", "cos", "七牛"]},
   {"packid": "otools-jimao", "label": "几猫港区 · 国产3A大作", "short": "Jimao Port", "logo": "/new/plugin-logos/otools-jimao.svg"},
   {"packid": "otools-kakatie", "label": "咔咔贴", "short": "Kaka Sticker", "logo": "/new/plugin-logos/otools-kakatie.svg", "keys": ["大头贴", "咔咔贴", "拍照", "相框", "相机", "摄像头", "purikura"]},
   {"packid": "otools-lightcraft", "label": "LightCraft", "short": "LightCraft", "logo": "/plugin-logos/otools-lightcraft.svg", "keys": ["lightroom", "照片管理", "raw", "修图", "冲图", "图库", "调色"]},
