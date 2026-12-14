@@ -436,21 +436,175 @@ OTools ist eine Desktop‑Mini‑App‑Plattform für professionelle Szenarien. 
 
 ## /
 
-<HeroIntro />
+<HomeHero />
 
-<OriginStory />
+<LogoMarquee />
 
-<PlatformHighlights />
+<ReplaceMatrix />
 
-<PluginShowcase />
+<ScrollStory />
 
-<TabsWorkflow />
+<McpGateway />
 
-<DocCta />
+<PlatformEdge />
+
+<PluginWall />
+
+<DevPorting />
+
+<HomeCta />
+
+## /plugins/facepack
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/facepack 的 JSON-LD）_
+
+## /plugins/faith-gongde-plus
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/faith-gongde-plus 的 JSON-LD）_
+
+## /plugins/gif
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/gif 的 JSON-LD）_
+
+## /plugins
+
+<PluginMarket />
+
+## /plugins/kelp-qrcode
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/kelp-qrcode 的 JSON-LD）_
+
+## /plugins/mind-map-free
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/mind-map-free 的 JSON-LD）_
+
+## /plugins/otools-ai-switch
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-ai-switch 的 JSON-LD）_
+
+## /plugins/otools-aigv
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-aigv 的 JSON-LD）_
+
+## /plugins/otools-aimp
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-aimp 的 JSON-LD）_
+
+## /plugins/otools-almanac
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-almanac 的 JSON-LD）_
+
+## /plugins/otools-audio
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-audio 的 JSON-LD）_
+
+## /plugins/otools-cad-viewer
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-cad-viewer 的 JSON-LD）_
+
+## /plugins/otools-cadcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-cadcraft 的 JSON-LD）_
+
+## /plugins/otools-cftunnel
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-cftunnel 的 JSON-LD）_
+
+## /plugins/otools-clipboard
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-clipboard 的 JSON-LD）_
+
+## /plugins/otools-colorpicker
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-colorpicker 的 JSON-LD）_
+
+## /plugins/otools-compositor
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-compositor 的 JSON-LD）_
+
+## /plugins/otools-concat
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-concat 的 JSON-LD）_
+
+## /plugins/otools-container
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-container 的 JSON-LD）_
+
+## /plugins/otools-crop
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-crop 的 JSON-LD）_
+
+## /plugins/otools-cutout
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-cutout 的 JSON-LD）_
+
+## /plugins/otools-daymark
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-daymark 的 JSON-LD）_
 
 ## /plugins/otools-dbm
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-dbm 的 JSON-LD）_
+
+## /plugins/otools-designcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-designcraft 的 JSON-LD）_
+
+## /plugins/otools-disk
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-disk 的 JSON-LD）_
+
+## /plugins/otools-doudizhu
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-doudizhu 的 JSON-LD）_
+
+## /plugins/otools-download
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-download 的 JSON-LD）_
+
+## /plugins/otools-draftcalc
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-draftcalc 的 JSON-LD）_
+
+## /plugins/otools-easel
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-easel 的 JSON-LD）_
+
+## /plugins/otools-easywsl
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-easywsl 的 JSON-LD）_
+
+## /plugins/otools-effectcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-effectcraft 的 JSON-LD）_
+
+## /plugins/otools-excalidraw
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-excalidraw 的 JSON-LD）_
+
+## /plugins/otools-fanyi
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-fanyi 的 JSON-LD）_
+
+## /plugins/otools-feixingqi
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-feixingqi 的 JSON-LD）_
+
+## /plugins/otools-figcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-figcraft 的 JSON-LD）_
+
+## /plugins/otools-fileshare
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-fileshare 的 JSON-LD）_
+
+## /plugins/otools-filmcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-filmcraft 的 JSON-LD）_
+
+## /plugins/otools-fishing
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-fishing 的 JSON-LD）_
 
 ## /plugins/otools-ftp
 
@@ -460,21 +614,289 @@ _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-git 的 JSON-LD）_
 
+## /plugins/otools-github
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-github 的 JSON-LD）_
+
+## /plugins/otools-gomoku
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-gomoku 的 JSON-LD）_
+
+## /plugins/otools-http
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-http 的 JSON-LD）_
+
+## /plugins/otools-idescriptor
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-idescriptor 的 JSON-LD）_
+
+## /plugins/otools-idphoto
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-idphoto 的 JSON-LD）_
+
+## /plugins/otools-image-tools
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-image-tools 的 JSON-LD）_
+
+## /plugins/otools-imagehost
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-imagehost 的 JSON-LD）_
+
+## /plugins/otools-jimao
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-jimao 的 JSON-LD）_
+
+## /plugins/otools-kakatie
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-kakatie 的 JSON-LD）_
+
+## /plugins/otools-lightcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-lightcraft 的 JSON-LD）_
+
+## /plugins/otools-lingchat
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-lingchat 的 JSON-LD）_
+
+## /plugins/otools-linuxdo
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-linuxdo 的 JSON-LD）_
+
+## /plugins/otools-live
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-live 的 JSON-LD）_
+
+## /plugins/otools-localsend
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-localsend 的 JSON-LD）_
+
+## /plugins/otools-mac-helper
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-mac-helper 的 JSON-LD）_
+
+## /plugins/otools-markdown
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-markdown 的 JSON-LD）_
+
+## /plugins/otools-microvm
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-microvm 的 JSON-LD）_
+
 ## /plugins/otools-mqtt
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-mqtt 的 JSON-LD）_
+
+## /plugins/otools-nav
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-nav 的 JSON-LD）_
+
+## /plugins/otools-ngork
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-ngork 的 JSON-LD）_
+
+## /plugins/otools-notes
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-notes 的 JSON-LD）_
+
+## /plugins/otools-ollama
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-ollama 的 JSON-LD）_
+
+## /plugins/otools-os-helper
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-os-helper 的 JSON-LD）_
+
+## /plugins/otools-pakcap
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-pakcap 的 JSON-LD）_
+
+## /plugins/otools-pdfcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-pdfcraft 的 JSON-LD）_
+
+## /plugins/otools-period
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-period 的 JSON-LD）_
+
+## /plugins/otools-photocraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-photocraft 的 JSON-LD）_
+
+## /plugins/otools-pic-collage
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-pic-collage 的 JSON-LD）_
+
+## /plugins/otools-portkill
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-portkill 的 JSON-LD）_
+
+## /plugins/otools-princess
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-princess 的 JSON-LD）_
+
+## /plugins/otools-puter-3d
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-3d 的 JSON-LD）_
+
+## /plugins/otools-puter-audio
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-audio 的 JSON-LD）_
+
+## /plugins/otools-puter-documents
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-documents 的 JSON-LD）_
+
+## /plugins/otools-puter-presentation
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-presentation 的 JSON-LD）_
+
+## /plugins/otools-puter-ps
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-ps 的 JSON-LD）_
+
+## /plugins/otools-puter-spreadsheet
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-spreadsheet 的 JSON-LD）_
+
+## /plugins/otools-puter-video
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-puter-video 的 JSON-LD）_
+
+## /plugins/otools-rates
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-rates 的 JSON-LD）_
+
+## /plugins/otools-recording
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-recording 的 JSON-LD）_
+
+## /plugins/otools-regex
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-regex 的 JSON-LD）_
+
+## /plugins/otools-releasehub
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-releasehub 的 JSON-LD）_
+
+## /plugins/otools-remotecrl
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-remotecrl 的 JSON-LD）_
+
+## /plugins/otools-reqwall
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-reqwall 的 JSON-LD）_
+
+## /plugins/otools-resume-helper
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-resume-helper 的 JSON-LD）_
+
+## /plugins/otools-rscode
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-rscode 的 JSON-LD）_
 
 ## /plugins/otools-scrcpy
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-scrcpy 的 JSON-LD）_
 
+## /plugins/otools-screendraw
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-screendraw 的 JSON-LD）_
+
+## /plugins/otools-seal-play
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-seal-play 的 JSON-LD）_
+
 ## /plugins/otools-servrun
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-servrun 的 JSON-LD）_
 
+## /plugins/otools-snake
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-snake 的 JSON-LD）_
+
+## /plugins/otools-soundcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-soundcraft 的 JSON-LD）_
+
+## /plugins/otools-spacelens
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-spacelens 的 JSON-LD）_
+
+## /plugins/otools-sslgo
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-sslgo 的 JSON-LD）_
+
+## /plugins/otools-starfish
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-starfish 的 JSON-LD）_
+
+## /plugins/otools-stock
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-stock 的 JSON-LD）_
+
+## /plugins/otools-tangshi
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-tangshi 的 JSON-LD）_
+
 ## /plugins/otools-term
 
 _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-term 的 JSON-LD）_
+
+## /plugins/otools-toonflow
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-toonflow 的 JSON-LD）_
+
+## /plugins/otools-tts
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-tts 的 JSON-LD）_
+
+## /plugins/otools-uniplayer
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-uniplayer 的 JSON-LD）_
+
+## /plugins/otools-v2ex
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-v2ex 的 JSON-LD）_
+
+## /plugins/otools-vectorcraft
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-vectorcraft 的 JSON-LD）_
+
+## /plugins/otools-video
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-video 的 JSON-LD）_
+
+## /plugins/otools-vm
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-vm 的 JSON-LD）_
+
+## /plugins/otools-weiqi
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-weiqi 的 JSON-LD）_
+
+## /plugins/otools-wish-book
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-wish-book 的 JSON-LD）_
+
+## /plugins/otools-xiangqi
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-xiangqi 的 JSON-LD）_
+
+## /plugins/otools-yoyomusic
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-yoyomusic 的 JSON-LD）_
+
+## /plugins/otools-ziplark
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-ziplark 的 JSON-LD）_
+
+## /plugins/otools-zitext
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/otools-zitext 的 JSON-LD）_
+
+## /plugins/photopea-editor
+
+_（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net/plugins/photopea-editor 的 JSON-LD）_
 
 ## /guide/changelog
 
@@ -799,3 +1221,14 @@ _（页面正文由组件渲染；结构化数据见 https://ootools.lingyun.net
     <li><code>a90e1b4</code> · 2026-03-20 · fix: 移除 Git 组件推送选项对话框自动提交参数</li>
   </ul>
 </details>
+
+## /new
+
+<script setup>
+import NewProductStory from './NewProductStory.vue';
+import './experience.css';
+import './workspaces.css';
+import './demos/demos.css';
+</script>
+
+<NewProductStory />

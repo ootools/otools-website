@@ -34,7 +34,7 @@
 ### DBM（otools-dbm）
 > 一个客户端，连所有数据库。MySQL / PostgreSQL / Redis / MongoDB / ClickHouse… 统一连接管理、SQL 工作台、表结构与备份。
 - 落地页：/plugins/otools-dbm/
-- 独立版下载：https://github.com/ootools/otools-publish/releases/tag/plugin-app-otools-dbm-v0.2.3
+- 独立版下载：https://github.com/ootools/otools-publish/releases/tag/plugin-app-otools-dbm-v0.2.4
 - 界面预览图：/plugins/otools-dbm/tables-light.webp（明）/ tables-dark.webp（暗）
 - 功能：多引擎统一管理 —— 关系型、文档型、键值、列式与分析型数据库放进同一份连接列表，带环境标签防误操作。
 - 功能：查询工作台 —— 多标签 SQL 编辑、执行计划、结果分页与导出，大结果集也不卡。
@@ -118,6 +118,848 @@
 - 相比同类（scrcpy / Vysor / ApowerMirror / AirDroid 等）：图形化设备列表代替反复敲 adb connect，设备多的时候切换成本明显更低。
 - 相比同类（scrcpy / Vysor / ApowerMirror / AirDroid 等）：控制与画面同步在同一窗口，演示、调试、录屏场景都能直接用。
 - 相比同类（scrcpy / Vysor / ApowerMirror / AirDroid 等）：可独立版运行，与其他 OTools 工具互不依赖。
+
+### Photo Studio（otools-puter-ps）
+> 把照片修图搬进工作台。图层、滤镜、调整一应俱全，导入导出都是本地文件，不必在多个修图软件间来回切换。
+- 落地页：/plugins/otools-puter-ps/
+- 界面预览图：/plugins/otools-puter-ps/edit-light.webp（明）/ edit-dark.webp（暗）
+- 功能：专业修图 —— 画笔、选区、变换等核心工具齐全，大图处理流畅不卡顿。
+- 功能：图层管理 —— 多图层、混合模式与不透明度，非破坏式编辑随时可改。
+- 功能：滤镜与调整 —— 曲线、色阶、模糊锐化等调整，效果实时预览。
+- 功能：本地导出 —— 保存为 PNG / JPEG / WebP 等常见格式，直接落到本地磁盘。
+
+### 3D Studio（otools-puter-3d）
+> 在桌面端做 3D 场景。建模、材质、动画一个工作台搞定，场景存在本地文件，随时打开继续编辑。
+- 落地页：/plugins/otools-puter-3d/
+- 界面预览图：/plugins/otools-puter-3d/layout-light.webp（明）/ layout-dark.webp（暗）
+- 功能：实时视口 —— WebGL 实时渲染，旋转缩放平移一气呵成。
+- 功能：建模工具 —— 基础几何体、变换与组合，快速搭出场景。
+- 功能：材质光照 —— 为物体赋予材质与灯光，实时查看效果。
+- 功能：动画时间线 —— 关键帧动画与运动路径，预览播放一条龙。
+
+### Documents（otools-puter-documents）
+> 顺手的文档编辑器。撰写、排版、导出都在一个窗口完成，文件就是本地普通文档，随时用其它软件打开。
+- 落地页：/plugins/otools-puter-documents/
+- 界面预览图：/plugins/otools-puter-documents/report-light.webp（明）/ report-dark.webp（暗）
+- 功能：流畅编辑 —— 标题、列表、表格、图片，常用排版开箱即用。
+- 功能：格式排版 —— 字体、字号、颜色、段落样式一键套用。
+- 功能：多格式导出 —— 导出 DOCX / PDF 等格式，兼容主流办公软件。
+- 功能：本地优先 —— 文档存在本机目录，就是访达里可见的普通文件。
+
+### Spreadsheet（otools-puter-spreadsheet）
+> 桌面端电子表格。公式、图表、数据整理一屏完成，表格存本地，导入 CSV、导出 Excel 都方便。
+- 落地页：/plugins/otools-puter-spreadsheet/
+- 界面预览图：/plugins/otools-puter-spreadsheet/sample-light.webp（明）/ sample-dark.webp（暗）
+- 功能：数据网格 —— 大表格滚动流畅，选中、填充、排序得心应手。
+- 功能：公式函数 —— 常用公式与函数，自动重算，错误高亮提示。
+- 功能：图表 —— 把数据变成柱状、折现、饼图，直观呈现。
+- 功能：导入导出 —— 打开 CSV，另存 Excel，与其它工具无缝衔接。
+
+### Presentation（otools-puter-presentation）
+> 把演示搬进工作台。幻灯片编辑、设计、演示放映一个窗口完成，工程存本地，随时随地接着改。
+- 落地页：/plugins/otools-puter-presentation/
+- 界面预览图：/plugins/otools-puter-presentation/story-light.webp（明）/ story-dark.webp（暗）
+- 功能：幻灯片编辑 —— 新增、重排、版式切换，文本形状自由摆放。
+- 功能：设计与主题 —— 内置主题与快速样式，统一演示风格。
+- 功能：动画切换 —— 为元素与页面添加动画和切换效果。
+- 功能：放映演示 —— 一键进入全屏放映，演示者备注随手可看。
+
+### Audio Studio（otools-puter-audio）
+> 桌面端音频工作台。多轨编辑、效果、混音一个窗口搞定，音频工程存本地，导出常见格式。
+- 落地页：/plugins/otools-puter-audio/
+- 界面预览图：/plugins/otools-puter-audio/session-light.webp（明）/ session-dark.webp（暗）
+- 功能：多轨时间线 —— 多轨排列、剪切、淡入淡出，编辑直观高效。
+- 功能：轨道与效果 —— 为轨道添加效果，实时监听处理结果。
+- 功能：混音台 —— 音量、声像、静音独奏，一屏完成混音。
+- 功能：导出 —— 导出 WAV / MP3 等格式，直接保存到本地。
+
+### Video Studio（otools-video）
+> 桌面端视频剪辑。时间线剪辑、效果、导出一个工作台完成，素材与工程都在本地。
+- 落地页：/plugins/otools-video/
+- 界面预览图：/plugins/otools-video/template-light.webp（明）/ template-dark.webp（暗）
+- 功能：时间线剪辑 —— 多轨时间线，剪切、分割、拼接一气呵成。
+- 功能：实时预览 —— 播放头实时预览，编辑即刻可见。
+- 功能：效果与转场 —— 为片段添加效果与转场，丰富画面表现。
+- 功能：导出 —— 导出常见视频格式，直接保存到本地磁盘。
+- 功能：文本与字幕 —— 在时间线叠加文本轨，编辑标题、字幕与标注，所见即所得。
+- 功能：精确定位 —— 把播放头拖到任意位置或 2/3 处，预览对应帧、对齐剪辑点，精准掌控节奏。
+
+### CADCraft（otools-cadcraft）
+> AutoCAD 式 CAD 制图。命令行式绘图、对象捕捉、图层标注，DXF 读写与 DWG 打开，图纸全部留在本地。
+- 落地页：/plugins/otools-cadcraft/
+- 界面预览图：/plugins/otools-cadcraft/sample-light.webp（明）/ sample-dark.webp（暗）
+- 功能：命令行绘图 —— AutoCAD 式命令行加对象捕捉，直线圆弧样样精确。
+- 功能：图层与标注 —— 图层管理、尺寸标注、填充与图块，工程图一应俱全。
+- 功能：DXF / DWG —— DXF 读写、DWG 打开，与主流 CAD 交换无忧。
+- 功能：纯本地运行 —— WASM 本地渲染，图纸不出本机。
+
+### PdfCraft（otools-pdfcraft）
+> Acrobat 式 PDF 工作台。阅读批注、合并拆分、重排加密、表单与签名，一个工作台全部搞定。
+- 落地页：/plugins/otools-pdfcraft/
+- 界面预览图：/plugins/otools-pdfcraft/view-light.webp（明）/ view-dark.webp（暗）
+- 功能：阅读批注 —— 高亮、下划线、便签，批注随文档保存。
+- 功能：合并拆分 —— 多份 PDF 合并、按页拆分，拖拽即成。
+- 功能：加密与重排 —— 密码保护、页面重排，安全与秩序兼得。
+- 功能：表单与签名 —— 填写表单、手写签名，流程闭环。
+
+### DesignCraft（otools-designcraft）
+> InDesign 式排版设计。页面网格、图文框、段落与字符样式、主页母版，排版直接到印刷级输出。
+- 落地页：/plugins/otools-designcraft/
+- 界面预览图：/plugins/otools-designcraft/sample-light.webp（明）/ sample-dark.webp（暗）
+- 功能：页面网格 —— 栏网格与基线对齐，版式从骨架开始讲究。
+- 功能：段落与字符样式 —— 样式驱动排版，改一处全局更新。
+- 功能：主页母版 —— 主页统一页眉页脚，多页文档不做重复劳动。
+- 功能：印刷级导出 —— 导出 PDF，印刷输出直接可用。
+
+### VectorCraft（otools-vectorcraft）
+> Illustrator 式矢量绘图。钢笔贝塞尔、路径运算、渐变网格，从标志图标到插画全程矢量。
+- 落地页：/plugins/otools-vectorcraft/
+- 界面预览图：/plugins/otools-vectorcraft/artwork-light.webp（明）/ artwork-dark.webp（暗）
+- 功能：钢笔工具 —— 贝塞尔曲线精准控制，锚点手柄随心调。
+- 功能：路径运算 —— 并集差集交集，复杂图形一步成型。
+- 功能：渐变与网格 —— 渐变填充与网格，色彩过渡细腻。
+- 功能：SVG 导入导出 —— 与主流矢量格式无缝交换。
+
+### FilmCraft（otools-filmcraft）
+> Premiere 式视频剪辑。时间线、转场、调色与音频混合，剪辑全流程本地完成。
+- 落地页：/plugins/otools-filmcraft/
+- 界面预览图：/plugins/otools-filmcraft/demo-light.webp（明）/ demo-dark.webp（暗）
+- 功能：多轨时间线 —— 视频音频多轨剪辑，剪切分割拼接顺手。
+- 功能：转场 —— 叠化划像等转场，节奏过渡自然。
+- 功能：调色 —— 亮度曲线与色彩平衡，画面质感自己掌控。
+- 功能：音频混合 —— 多轨混音与淡入淡出，声画同步。
+
+### EffectCraft（otools-effectcraft）
+> After Effects 式动效合成。合成图层、关键帧、特效与渲染队列，动效合成一条流水线。
+- 落地页：/plugins/otools-effectcraft/
+- 界面预览图：/plugins/otools-effectcraft/demo-light.webp（明）/ demo-dark.webp（暗）
+- 功能：合成图层 —— 图层堆栈式合成，混合模式与蒙版齐全。
+- 功能：关键帧动画 —— 属性打关键帧，缓动曲线细腻可控。
+- 功能：特效 —— 模糊、发光、扭曲，特效即加即见。
+- 功能：渲染队列 —— 批量排队渲染，导出省心。
+
+### LightCraft（otools-lightcraft）
+> Lightroom 式照片冲图。图库管理、评分筛选、RAW 冲图，照片从挑选到出片一站完成。
+- 落地页：/plugins/otools-lightcraft/
+- 界面预览图：/plugins/otools-lightcraft/demo-light.webp（明）/ demo-dark.webp（暗）
+- 功能：图库管理 —— 照片归档、评分与旗标，筛选对比一目了然。
+- 功能：冲图调整 —— 曝光、白平衡与曲线，RAW 冲图无损编辑。
+- 功能：RAW 支持 —— 主流相机 RAW 直接打开，细节全保留。
+- 功能：批量导出 —— 预设批量出图，尺寸格式随心配。
+
+### Facepack（facepack）
+> Facepack 表情包，把常用工作装进 OTools 工作台。多源表情搜索、空白表情制作和 GIF 快编导出。
+- 落地页：/plugins/facepack/
+- 界面预览图：/plugins/facepack/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：表情搜索 —— 在表情搜索中集中查看与管理当前对象，状态一目了然。
+- 功能：空白制作 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「搜索示例表情」即可看到「找到 3 个」，演示不连接真实服务、不读写本机文件。
+
+### 功德+1（faith-gongde-plus）
+> 功德+1，把常用工作装进 OTools 工作台。选择不同信仰场景，在各自的法器或象征物上点击一次，完成一次本地持久化的功德+1。
+- 落地页：/plugins/faith-gongde-plus/
+- 界面预览图：/plugins/faith-gongde-plus/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：木鱼 —— 在木鱼中集中查看与管理当前对象，状态一目了然。
+- 功能：祈福 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「敲一下演示木鱼」即可看到「累计 1」，演示不连接真实服务、不读写本机文件。
+
+### GIF（gif）
+> GIF 动图制作，把常用工作装进 OTools 工作台。GIF、视频、图片序列导入，逐帧时间线编辑与工程二次导出。
+- 落地页：/plugins/gif/
+- 界面预览图：/plugins/gif/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：项目 —— 在项目中集中查看与管理当前对象，状态一目了然。
+- 功能：素材 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加示例帧」即可看到「4 帧」，演示不连接真实服务、不读写本机文件。
+
+### QRCode（kelp-qrcode）
+> 海带二维码，把二维码生成装进 OTools 工作台。输入一段短文本，生成网页内的二维码预览。
+- 落地页：/plugins/kelp-qrcode/
+- 界面预览图：/plugins/kelp-qrcode/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：编码内容 —— 在编码内容中集中查看与管理当前对象，状态一目了然。
+- 功能：样式 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成演示二维码」即可看到「otools://demo」，演示不连接真实服务、不读写本机文件。
+
+### 思维导图（mind-map-free）
+> 思维导图，把常用工作装进 OTools 工作台。开源思维导图，完整官方 UI + 胶囊风格界面，内置「青瓷」主题（釉面开片 + 青花瓷器剪影背景），支持多格式导入导出。
+- 落地页：/plugins/mind-map-free/
+- 界面预览图：/plugins/mind-map-free/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：大纲 —— 在大纲中集中查看与管理当前对象，状态一目了然。
+- 功能：主题 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「插入演示子节点」即可看到「新想法」，演示不连接真实服务、不读写本机文件。
+
+### AI Switch · AI本地网关（otools-ai-switch）
+> AI Switch · AI本地网关，把模型网关装进 OTools 工作台。统一管理 AI 账号、模型路由和客户端接入，提供本地 AI 接口、用量统计、MCP 与 Skills 管理。
+- 落地页：/plugins/otools-ai-switch/
+- 界面预览图：/plugins/otools-ai-switch/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：模型路由 —— 在模型路由中集中查看与管理当前对象，状态一目了然。
+- 功能：连接池 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发送演示请求」即可看到「200 OK」，演示不连接真实服务、不读写本机文件。
+
+### Novella Studio（otools-aigv）
+> AI 漫剧创作，把内容策划装进 OTools 工作台。从一句话梗概切出可检查的镜头卡片。
+- 落地页：/plugins/otools-aigv/
+- 界面预览图：/plugins/otools-aigv/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：项目 —— 在项目中集中查看与管理当前对象，状态一目了然。
+- 功能：角色 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成演示分镜」即可看到「3 个镜头」，演示不连接真实服务、不读写本机文件。
+
+### AIMP Writer（otools-aimp）
+> 公众号AI助手，把常用工作装进 OTools 工作台。AI 公众号写作工作台，支持策划、流式生成、去 AI 化和配图。
+- 落地页：/plugins/otools-aimp/
+- 界面预览图：/plugins/otools-aimp/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：选题策划 —— 在选题策划中集中查看与管理当前对象，状态一目了然。
+- 功能：文章列表 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成示例文章」即可看到「桌面工作流」，演示不连接真实服务、不读写本机文件。
+
+### Chronos Almanac（otools-almanac）
+> 岁纪 · 万年历与倒数日，把日历管理装进 OTools 工作台。展示本地固定日期的日历信息。
+- 落地页：/plugins/otools-almanac/
+- 界面预览图：/plugins/otools-almanac/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：万年历 —— 在万年历中集中查看与管理当前对象，状态一目了然。
+- 功能：节气 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「查看今日示例」即可看到「今日宜」，演示不连接真实服务、不读写本机文件。
+
+### AudioLab（otools-audio）
+> AudioLab，把音频处理装进 OTools 工作台。音频剪辑与工程。
+- 落地页：/plugins/otools-audio/
+- 界面预览图：/plugins/otools-audio/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：素材库 —— 在素材库中集中查看与管理当前对象，状态一目了然。
+- 功能：轨道 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示音频」即可看到「播放中」，演示不连接真实服务、不读写本机文件。
+
+### CAD 查看器（otools-cad-viewer）
+> CAD 查看器，把矢量绘图装进 OTools 工作台。在 OTools 中查看 DXF / DWG CAD 图纸，支持矢量解析、DWG 原生预览、缩放、平移和暗色画布。
+- 落地页：/plugins/otools-cad-viewer/
+- 界面预览图：/plugins/otools-cad-viewer/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：图层 —— 在图层中集中查看与管理当前对象，状态一目了然。
+- 功能：布局 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「切换演示图层」即可看到「家具层已隐藏」，演示不连接真实服务、不读写本机文件。
+
+### CFTunnel（otools-cftunnel）
+> CFTunnel，把常用工作装进 OTools 工作台。Cloudflare Tunnel 管理。
+- 落地页：/plugins/otools-cftunnel/
+- 界面预览图：/plugins/otools-cftunnel/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：隧道 —— 在隧道中集中查看与管理当前对象，状态一目了然。
+- 功能：公共主机名 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示隧道」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### Clipboard History（otools-clipboard）
+> 剪贴板历史，把剪贴板管理装进 OTools 工作台。保存文本与图片剪贴板历史，支持搜索、置顶、暂停，以及通过宿主按需同步。
+- 落地页：/plugins/otools-clipboard/
+- 界面预览图：/plugins/otools-clipboard/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：历史 —— 在历史中集中查看与管理当前对象，状态一目了然。
+- 功能：收藏 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「固定演示片段」即可看到「已固定」，演示不连接真实服务、不读写本机文件。
+
+### Color Picker（otools-colorpicker）
+> 屏幕取色，把颜色工具装进 OTools 工作台。启动即进入原生全屏取色并自动复制，手动打开面板查看色卡、格式和最近颜色。
+- 落地页：/plugins/otools-colorpicker/
+- 界面预览图：/plugins/otools-colorpicker/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：取色器 —— 在取色器中集中查看与管理当前对象，状态一目了然。
+- 功能：颜色库 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「取一个演示颜色」即可看到「#6E9BFF」，演示不连接真实服务、不读写本机文件。
+
+### Concat（otools-concat）
+> Concat 剪辑，把时间线编辑装进 OTools 工作台。本地优先的快剪视频编辑器：多轨时间线、剪切拼接、变速、文字与滤镜，离线导出 MP4。
+- 落地页：/plugins/otools-concat/
+- 界面预览图：/plugins/otools-concat/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：素材库 —— 在素材库中集中查看与管理当前对象，状态一目了然。
+- 功能：时间线 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示时间线」即可看到「00:12」，演示不连接真实服务、不读写本机文件。
+
+### 合成器专业版（otools-compositor）
+> 合成器，把常用工作装进 OTools 工作台。切换预置图层，查看合成器画布。
+- 落地页：/plugins/otools-compositor/
+- 界面预览图：/plugins/otools-compositor/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：合成 —— 在合成中集中查看与管理当前对象，状态一目了然。
+- 功能：素材 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「预览合成结果」即可看到「合成预览」，演示不连接真实服务、不读写本机文件。
+
+### Podman Container（otools-container）
+> Podman容器，把常用工作装进 OTools 工作台。管理 Podman 容器、镜像、卷、Compose 项目与 OpenClaw 工作区。
+- 落地页：/plugins/otools-container/
+- 界面预览图：/plugins/otools-container/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：容器 —— 在容器中集中查看与管理当前对象，状态一目了然。
+- 功能：镜像 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示容器」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### CropStudio（otools-crop）
+> 截图，把常用工作装进 OTools 工作台。截图框选、编辑与导出。
+- 落地页：/plugins/otools-crop/
+- 界面预览图：/plugins/otools-crop/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：框选截图 —— 在框选截图中集中查看与管理当前对象，状态一目了然。
+- 功能：标注 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「框选演示区域」即可看到「640 × 360」，演示不连接真实服务、不读写本机文件。
+
+### 抠图（otools-cutout）
+> 抠图，把常用工作装进 OTools 工作台。基于 macOS Vision API 进行图片抠图，支持拖拽对比原图和透明背景结果。
+- 落地页：/plugins/otools-cutout/
+- 界面预览图：/plugins/otools-cutout/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：选择图片 —— 在选择图片中集中查看与管理当前对象，状态一目了然。
+- 功能：原图对比 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「演示去背景」即可看到「透明背景」，演示不连接真实服务、不读写本机文件。
+
+### Daymark（otools-daymark）
+> 朝夕 · 倒数日，把日历管理装进 OTools 工作台。倒数日只保存在当前网页演示实例。
+- 落地页：/plugins/otools-daymark/
+- 界面预览图：/plugins/otools-daymark/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：倒数日 —— 在倒数日中集中查看与管理当前对象，状态一目了然。
+- 功能：日历 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加演示倒数日」即可看到「还有 100 天」，演示不连接真实服务、不读写本机文件。
+
+### DiskCleaner（otools-disk）
+> 蓝鲸磁盘助手，把常用工作装进 OTools 工作台。扫描常见开发缓存与大体积目录，支持多路径勾选清理。
+- 落地页：/plugins/otools-disk/
+- 界面预览图：/plugins/otools-disk/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：总览 —— 在总览中集中查看与管理当前对象，状态一目了然。
+- 功能：开发缓存 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「扫描示例目录」即可看到「缓存扫描完成」，演示不连接真实服务、不读写本机文件。
+
+### Fight the Landlord（otools-doudizhu）
+> 斗地主，把卡牌游戏装进 OTools 工作台。三人牌局只使用固定的网页样本。
+- 落地页：/plugins/otools-doudizhu/
+- 界面预览图：/plugins/otools-doudizhu/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：牌桌 —— 在牌桌中集中查看与管理当前对象，状态一目了然。
+- 功能：记牌器 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发一局演示牌」即可看到「叫地主」，演示不连接真实服务、不读写本机文件。
+
+### Download（otools-download）
+> 下载器，把常用工作装进 OTools 工作台。支持 ed2k/bt/m3u8/网页视频解析选择下载的多协议下载器。
+- 落地页：/plugins/otools-download/
+- 界面预览图：/plugins/otools-download/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：全部任务 —— 在全部任务中集中查看与管理当前对象，状态一目了然。
+- 功能：下载中 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加演示下载」即可看到「demo-video.mp4」，演示不连接真实服务、不读写本机文件。
+
+### Draft Calculator（otools-draftcalc）
+> 稿纸计算器，把算式验算装进 OTools 工作台。稿纸上手写算式自动识别计算：四则、分数、乘方、根号，写完等号即出结果，验算自动打分。
+- 落地页：/plugins/otools-draftcalc/
+- 界面预览图：/plugins/otools-draftcalc/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：稿纸 —— 在稿纸中集中查看与管理当前对象，状态一目了然。
+- 功能：算式 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「验算演示算式」即可看到「12」，演示不连接真实服务、不读写本机文件。
+
+### Easel（otools-easel）
+> Easel 内容工坊，把常用工作装进 OTools 工作台。画像驱动的社媒内容工作台（移植自 ZJU-REAL/Easel）：账号画像、技能库与发现/策划/创作对话，一条工作流做到成稿。
+- 落地页：/plugins/otools-easel/
+- 界面预览图：/plugins/otools-easel/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：账号画像 —— 在账号画像中集中查看与管理当前对象，状态一目了然。
+- 功能：选题 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成示例选题」即可看到「桌面工作流」，演示不连接真实服务、不读写本机文件。
+
+### EasyWSL（otools-easywsl）
+> 轻羽 EasyWSL，把虚拟机管理装进 OTools 工作台。独立原生插件：在 Windows 上管理 WSL 发行版、.wslconfig 与常用命令。
+- 落地页：/plugins/otools-easywsl/
+- 界面预览图：/plugins/otools-easywsl/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：发行版 —— 在发行版中集中查看与管理当前对象，状态一目了然。
+- 功能：资源配置 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示发行版」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### Excalidraw（otools-excalidraw）
+> Excalidraw，把常用工作装进 OTools 工作台。在 OTools 中直接打开 Excalidraw 白板，并提供外部打开与快速刷新入口。
+- 落地页：/plugins/otools-excalidraw/
+- 界面预览图：/plugins/otools-excalidraw/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：选择 —— 在选择中集中查看与管理当前对象，状态一目了然。
+- 功能：矩形 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加演示矩形」即可看到「新矩形」，演示不连接真实服务、不读写本机文件。
+
+### Fanyi（otools-fanyi）
+> 翻译集合，把常用工作装进 OTools 工作台。九大在线翻译入口：顶部标签切换、站点开关配置；百度/搜狗/必应支持预填，其他站提供手动粘贴及浏览器兜底。
+- 落地页：/plugins/otools-fanyi/
+- 界面预览图：/plugins/otools-fanyi/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：聚合翻译 —— 在聚合翻译中集中查看与管理当前对象，状态一目了然。
+- 功能：收藏 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「演示翻译」即可看到「桌面工具，随手打开。」，演示不连接真实服务、不读写本机文件。
+
+### Aeroplane Chess（otools-feixingqi）
+> 飞行棋，把棋牌对局装进 OTools 工作台。骰子和棋子移动均为本地固定演示。
+- 落地页：/plugins/otools-feixingqi/
+- 界面预览图：/plugins/otools-feixingqi/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：棋盘 —— 在棋盘中集中查看与管理当前对象，状态一目了然。
+- 功能：玩家 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「掷演示骰子」即可看到「前进 3 格」，演示不连接真实服务、不读写本机文件。
+
+### FigCraft（otools-figcraft）
+> FigCraft 设计，把版面设计装进 OTools 工作台。FigCraft（开源、纯 Rust 重写的 Figma 式界面设计工具）的 OTools 插件版：画布、自动布局、组件与变体、矢量网络、样式与变量、原型，以及 .figcraft / .fig / SVG 导入与导出。
+- 落地页：/plugins/otools-figcraft/
+- 界面预览图：/plugins/otools-figcraft/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：画布 —— 在画布中集中查看与管理当前对象，状态一目了然。
+- 功能：组件 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「插入演示组件」即可看到「按钮组件」，演示不连接真实服务、不读写本机文件。
+
+### File Share（otools-fileshare）
+> 文件共享，把文件管理装进 OTools 工作台。局域网文件互传：手机浏览器免装直连，断点续传满速下载，支持文件夹打包、文本分享与上传。
+- 落地页：/plugins/otools-fileshare/
+- 界面预览图：/plugins/otools-fileshare/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文件 —— 在文件中集中查看与管理当前对象，状态一目了然。
+- 功能：分享 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「创建演示分享」即可看到「分享链接」，演示不连接真实服务、不读写本机文件。
+
+### Deep Sea Fishing（otools-fishing）
+> 深海渔场，把常用工作装进 OTools 工作台。在固定鱼池里完成一次轻量互动。
+- 落地页：/plugins/otools-fishing/
+- 界面预览图：/plugins/otools-fishing/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：渔场 —— 在渔场中集中查看与管理当前对象，状态一目了然。
+- 功能：鱼篓 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「投掷演示鱼饵」即可看到「钓到 1 条鱼」，演示不连接真实服务、不读写本机文件。
+
+### Gomoku（otools-gomoku）
+> 五子棋，把棋牌对局装进 OTools 工作台。在九路棋盘上落一枚示例棋子。
+- 落地页：/plugins/otools-gomoku/
+- 界面预览图：/plugins/otools-gomoku/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：棋盘 —— 在棋盘中集中查看与管理当前对象，状态一目了然。
+- 功能：对局 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「落下演示棋子」即可看到「AI 思考」，演示不连接真实服务、不读写本机文件。
+
+### GitHub（otools-github）
+> GitHub 仓库管理，把社区阅读装进 OTools 工作台。用 GitHub 官方 API 浏览公开仓库排行榜、检索仓库、管理自己的仓库；支持 OAuth 设备流登录、README 与文件树查看、Issue 浏览。
+- 落地页：/plugins/otools-github/
+- 界面预览图：/plugins/otools-github/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：热门仓库 —— 在热门仓库中集中查看与管理当前对象，状态一目了然。
+- 功能：代码 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开演示仓库」即可看到「README.md」，演示不连接真实服务、不读写本机文件。
+
+### HttpWorkbench（otools-http）
+> 蓝鲸 HTTP，把常用工作装进 OTools 工作台。HTTP 请求调试与收藏夹式树形管理。
+- 落地页：/plugins/otools-http/
+- 界面预览图：/plugins/otools-http/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：请求集合 —— 在请求集合中集中查看与管理当前对象，状态一目了然。
+- 功能：环境变量 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发送演示请求」即可看到「200 OK」，演示不连接真实服务、不读写本机文件。
+
+### iDescriptor（otools-idescriptor）
+> iDescriptor 设备管家，把设备管理装进 OTools 工作台。展示预置设备信息，不读取 USB 或系统硬件。
+- 落地页：/plugins/otools-idescriptor/
+- 界面预览图：/plugins/otools-idescriptor/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：设备 —— 在设备中集中查看与管理当前对象，状态一目了然。
+- 功能：硬件 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「扫描演示设备」即可看到「1 台设备」，演示不连接真实服务、不读写本机文件。
+
+### ID Photo（otools-idphoto）
+> 水母证件照，把常用工作装进 OTools 工作台。证件照抠图、排版、打印与导出。
+- 落地页：/plugins/otools-idphoto/
+- 界面预览图：/plugins/otools-idphoto/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：证件照 —— 在证件照中集中查看与管理当前对象，状态一目了然。
+- 功能：换底色 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成演示排版」即可看到「一寸 · 8 张」，演示不连接真实服务、不读写本机文件。
+
+### Image Tools（otools-image-tools）
+> 轻图工坊，把常用工作装进 OTools 工作台。对色块示意图执行一次本地预览处理。
+- 落地页：/plugins/otools-image-tools/
+- 界面预览图：/plugins/otools-image-tools/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：图片 —— 在图片中集中查看与管理当前对象，状态一目了然。
+- 功能：批处理 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「处理演示图片」即可看到「处理完成」，演示不连接真实服务、不读写本机文件。
+
+### ImageHost（otools-imagehost）
+> 图床，把文件管理装进 OTools 工作台。多图床上传与管理：匿名免费图床、Imgur/SM.MS/GitHub，以及自建阿里云 OSS、腾讯云 COS、七牛云、AWS S3 兼容存储。
+- 落地页：/plugins/otools-imagehost/
+- 界面预览图：/plugins/otools-imagehost/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：上传 —— 在上传中集中查看与管理当前对象，状态一目了然。
+- 功能：图床配置 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「上传演示图片」即可看到「Markdown 链接」，演示不连接真实服务、不读写本机文件。
+
+### Jimao Port（otools-jimao）
+> 几猫港区 · 国产3A大作，把卡牌游戏装进 OTools 工作台。查看固定的港区地图和任务卡。
+- 落地页：/plugins/otools-jimao/
+- 界面预览图：/plugins/otools-jimao/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：港区 —— 在港区中集中查看与管理当前对象，状态一目了然。
+- 功能：任务 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开演示港区」即可看到「港区地图」，演示不连接真实服务、不读写本机文件。
+
+### Kaka Sticker（otools-kakatie）
+> 咔咔贴，把图片处理装进 OTools 工作台。咔咔贴是一台装进 OTools 的大头贴机：真实摄像头取景、单拍定格，套上内置的真实透明相框即刻成片，照片只存本机、不上传。
+- 落地页：/plugins/otools-kakatie/
+- 界面预览图：/plugins/otools-kakatie/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：取景器 —— 在取景器中集中查看与管理当前对象，状态一目了然。
+- 功能：相框 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「拍摄演示大头贴」即可看到「相框已套用」，演示不连接真实服务、不读写本机文件。
+
+### Body Care（otools-live）
+> 人体保养中心，把日历管理装进 OTools 工作台。把喝水、护眼、吃药这些反复发生的小事管起来：循环或定点提醒、打卡与今日统计、桌面迷你窗，以及到点前居中的自定义提醒窗。
+- 落地页：/plugins/otools-live/
+- 界面预览图：/plugins/otools-live/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：今日计划 —— 在今日计划中集中查看与管理当前对象，状态一目了然。
+- 功能：提醒 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「完成喝水打卡」即可看到「已打卡」，演示不连接真实服务、不读写本机文件。
+
+### LingChat Companion（otools-lingchat）
+> 灵伴 AI 助手，把AI 对话装进 OTools 工作台。基于 LingChat 的独立桌宠助手，使用 Otools AI 与授权的插件数据。
+- 落地页：/plugins/otools-lingchat/
+- 界面预览图：/plugins/otools-lingchat/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：陪伴 —— 在陪伴中集中查看与管理当前对象，状态一目了然。
+- 功能：对话 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发送演示消息」即可看到「示例回答」，演示不连接真实服务、不读写本机文件。
+
+### LINUXDO（otools-linuxdo）
+> L 站社区，把社区阅读装进 OTools 工作台。匿名浏览 LINUX DO（linux.do）分类、最新、热门与精选主题及回复；被 Cloudflare 盾拦截时可用自己浏览器的 cf_clearance 自救。
+- 落地页：/plugins/otools-linuxdo/
+- 界面预览图：/plugins/otools-linuxdo/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：最新 —— 在最新中集中查看与管理当前对象，状态一目了然。
+- 功能：分类 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开示例主题」即可看到「Linux.do」，演示不连接真实服务、不读写本机文件。
+
+### LocalSend · 局域网互传（otools-localsend）
+> LocalSend · 局域网互传，把文件互传装进 OTools 工作台。展示固定的局域网设备发现结果。
+- 落地页：/plugins/otools-localsend/
+- 界面预览图：/plugins/otools-localsend/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：附近设备 —— 在附近设备中集中查看与管理当前对象，状态一目了然。
+- 功能：发送 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发现演示设备」即可看到「2 台设备」，演示不连接真实服务、不读写本机文件。
+
+### Mac 助手（otools-mac-helper）
+> Mac 助手，把常用工作装进 OTools 工作台。聚合鼠标滚轮反转、风扇能力探测、电池健康与充电管理入口的 macOS 助手。
+- 落地页：/plugins/otools-mac-helper/
+- 界面预览图：/plugins/otools-mac-helper/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：概览 —— 在概览中集中查看与管理当前对象，状态一目了然。
+- 功能：滚轮 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「切换演示滚轮方向」即可看到「已反转」，演示不连接真实服务、不读写本机文件。
+
+### SeagrassMarkdown（otools-markdown）
+> 海草 Markdown，把常用工作装进 OTools 工作台。Markdown 编辑与文档树。
+- 落地页：/plugins/otools-markdown/
+- 界面预览图：/plugins/otools-markdown/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文档树 —— 在文档树中集中查看与管理当前对象，状态一目了然。
+- 功能：README.md —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「切换演示预览」即可看到「阅读模式」，演示不连接真实服务、不读写本机文件。
+
+### MicroVM（otools-microvm）
+> 轻量虚拟机，把虚拟机管理装进 OTools 工作台。轻量 microVM：本地运行 Linux 工作负载、存储卷与 OpenClaw 网关。
+- 落地页：/plugins/otools-microvm/
+- 界面预览图：/plugins/otools-microvm/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：虚拟机 —— 在虚拟机中集中查看与管理当前对象，状态一目了然。
+- 功能：存储卷 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示 microVM」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### SardineNav（otools-nav）
+> 沙丁鱼导航，把常用工作装进 OTools 工作台。本地书签与分类管理，支持浏览器导入与 AI 整理。
+- 落地页：/plugins/otools-nav/
+- 界面预览图：/plugins/otools-nav/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：全部书签 —— 在全部书签中集中查看与管理当前对象，状态一目了然。
+- 功能：开发文档 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加演示书签」即可看到「Vue 文档」，演示不连接真实服务、不读写本机文件。
+
+### Ngork（otools-ngork）
+> Ngork，把常用工作装进 OTools 工作台。内网穿透与隧道。
+- 落地页：/plugins/otools-ngork/
+- 界面预览图：/plugins/otools-ngork/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：隧道列表 —— 在隧道列表中集中查看与管理当前对象，状态一目了然。
+- 功能：域名映射 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示映射」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### Notes（otools-notes）
+> 便笺，把常用工作装进 OTools 工作台。可独立拖动和缩放的桌面便笺，支持文字、待办清单、置顶和自动保存。
+- 落地页：/plugins/otools-notes/
+- 界面预览图：/plugins/otools-notes/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：全部便笺 —— 在全部便笺中集中查看与管理当前对象，状态一目了然。
+- 功能：文字 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「新增演示便笺」即可看到「新便笺」，演示不连接真实服务、不读写本机文件。
+
+### Ollama（otools-ollama）
+> Ollama，把AI 对话装进 OTools 工作台。本地 Ollama 模型管理、下载和对话工作台。
+- 落地页：/plugins/otools-ollama/
+- 界面预览图：/plugins/otools-ollama/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：本地模型 —— 在本地模型中集中查看与管理当前对象，状态一目了然。
+- 功能：对话记录 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发送演示消息」即可看到「示例回答」，演示不连接真实服务、不读写本机文件。
+
+### OS Helper（otools-os-helper）
+> 系统助手，把常用工作装进 OTools 工作台。跨平台系统助手，支持垃圾清理、启动项巡检和状态栏实时指标配置。
+- 落地页：/plugins/otools-os-helper/
+- 界面预览图：/plugins/otools-os-helper/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：垃圾清理 —— 在垃圾清理中集中查看与管理当前对象，状态一目了然。
+- 功能：启动项 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「巡检演示启动项」即可看到「巡检完成」，演示不连接真实服务、不读写本机文件。
+
+### Pakcap（otools-pakcap）
+> Pakcap，把常用工作装进 OTools 工作台。HTTPS 抓包与证书。
+- 落地页：/plugins/otools-pakcap/
+- 界面预览图：/plugins/otools-pakcap/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：会话列表 —— 在会话列表中集中查看与管理当前对象，状态一目了然。
+- 功能：HTTPS 证书 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「开始模拟抓包」即可看到「GET /api/plugins」，演示不连接真实服务、不读写本机文件。
+
+### Luna Period（otools-period）
+> 月汐 · 经期管理，把日历管理装进 OTools 工作台。周期记录只保存到当前网页实例。
+- 落地页：/plugins/otools-period/
+- 界面预览图：/plugins/otools-period/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：周期 —— 在周期中集中查看与管理当前对象，状态一目了然。
+- 功能：日历 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「记录演示周期」即可看到「已记录」，演示不连接真实服务、不读写本机文件。
+
+### PhotoCraft（otools-photocraft）
+> PhotoCraft，把图片处理装进 OTools 工作台。PhotoCraft（开源、纯 Rust 重写的 Photoshop 式图像编辑器）的 OTools 插件版：图层、选区、画笔、调整与滤镜、文字、矢量形状，以及 PSD/PNG/JPEG/RAW 等格式读写。
+- 落地页：/plugins/otools-photocraft/
+- 界面预览图：/plugins/otools-photocraft/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：图层 —— 在图层中集中查看与管理当前对象，状态一目了然。
+- 功能：滤镜 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「应用演示滤镜」即可看到「滤镜已应用」，演示不连接真实服务、不读写本机文件。
+
+### 蓝鲸拼图（otools-pic-collage）
+> 拼图，把常用工作装进 OTools 工作台。拼图工具，25 款可视化模板、拖拽换图、间距/圆角/留白可调，支持渐变与背景图、深色模式和多倍率导出。
+- 落地页：/plugins/otools-pic-collage/
+- 界面预览图：/plugins/otools-pic-collage/adjust-light.webp（明）/ adjust-dark.webp（暗）
+- 功能：模板 —— 在模板中集中查看与管理当前对象，状态一目了然。
+- 功能：素材 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「切换演示布局」即可看到「三联布局」，演示不连接真实服务、不读写本机文件。
+
+### PortKill（otools-portkill）
+> 虎鲸端口检测，把常用工作装进 OTools 工作台。按端口或进程名筛选监听进程，支持结束占用端口的进程。
+- 落地页：/plugins/otools-portkill/
+- 界面预览图：/plugins/otools-portkill/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：监听端口 —— 在监听端口中集中查看与管理当前对象，状态一目了然。
+- 功能：常用端口 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「扫描演示端口」即可看到「5173」，演示不连接真实服务、不读写本机文件。
+
+### Princess Dress Up（otools-princess）
+> 公主换装乐园，把常用工作装进 OTools 工作台。给 3-8 岁孩子的公主换装游戏：50 位主题公主、118 件独立造型部件，发型/礼服/上衣/头饰/道具分层自由搭配，实时预览、套装加成、转盘抽奖、相册收藏。
+- 落地页：/plugins/otools-princess/
+- 界面预览图：/plugins/otools-princess/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：衣橱 —— 在衣橱中集中查看与管理当前对象，状态一目了然。
+- 功能：搭配 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「换上演示礼服」即可看到「礼服」，演示不连接真实服务、不读写本机文件。
+
+### Video Studio（otools-puter-video）
+> 视频剪辑，把时间线编辑装进 OTools 工作台。Video Studio（HeyPuter/everything 的多轨视频剪辑器）的 OTools 插件版：时间线剪辑、字幕、特效、转场、调色、关键帧与硬件加速导出。工程与素材是本机目录里的普通文件，不走任何云账号。
+- 落地页：/plugins/otools-puter-video/
+- 界面预览图：/plugins/otools-puter-video/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：素材 —— 在素材中集中查看与管理当前对象，状态一目了然。
+- 功能：时间线 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示时间线」即可看到「00:12」，演示不连接真实服务、不读写本机文件。
+
+### Ripple Rates（otools-rates）
+> 汇澜 · 实时汇率换算，把常用工作装进 OTools 工作台。使用固定汇率展示金额换算。
+- 落地页：/plugins/otools-rates/
+- 界面预览图：/plugins/otools-rates/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：汇率 —— 在汇率中集中查看与管理当前对象，状态一目了然。
+- 功能：换算 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「换算演示汇率」即可看到「¥ 7.24」，演示不连接真实服务、不读写本机文件。
+
+### Recording Studio（otools-recording）
+> 屏幕录制，把常用工作装进 OTools 工作台。One-click region recording with a remembered selection, plus screen and camera recording with editable follow zoom, click effects and backgrounds.
+- 落地页：/plugins/otools-recording/
+- 界面预览图：/plugins/otools-recording/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：区域录制 —— 在区域录制中集中查看与管理当前对象，状态一目了然。
+- 功能：屏幕 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「开始模拟录制」即可看到「录制中」，演示不连接真实服务、不读写本机文件。
+
+### RegexLab（otools-regex）
+> 正则工具箱，把正则测试装进 OTools 工作台。在固定文本上运行安全的正则预览。
+- 落地页：/plugins/otools-regex/
+- 界面预览图：/plugins/otools-regex/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：实时测试 —— 输入正则即刻高亮匹配、展开捕获分组，逐条结果可点击定位。
+- 功能：常用正则库 —— 内置邮箱、手机号、身份证等常用表达式，按分类浏览、一键载入。
+- 功能：替换预览 —— 用原生 $1 / $<name> 语法替换，先预览结果再复制，不改动原文。
+- 功能：批量校验 —— 逐行整行校验，✓/✗ 徽标与通过率统计，一键复制失败行。
+- 功能：本地样本 —— 演示数据全部为本地固定样本，不连接真实服务、不读写本机文件。
+
+### ReleaseHub（otools-releasehub）
+> 追新，把常用工作装进 OTools 工作台。GitHub 软件更新中心：订阅发行、更新检查、下载与版本管理、Stars、仓库和动态；不含 AI 功能。
+- 落地页：/plugins/otools-releasehub/
+- 界面预览图：/plugins/otools-releasehub/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：仓库 —— 在仓库中集中查看与管理当前对象，状态一目了然。
+- 功能：版本 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「检查演示更新」即可看到「v1.2.0」，演示不连接真实服务、不读写本机文件。
+
+### RSCode Editor（otools-rscode）
+> RSCode 代码编辑器，把文本编辑装进 OTools 工作台。SideX 工作台的 OTools 独立插件版：基于 VS Code workbench 与 Monaco 编辑器，支持原生文件系统读写、多标签编辑、语法高亮、全局搜索与命令面板。终端、扩展宿主、LSP/DAP 与本地 AI Agent 等依赖原生后端的能力在插件版中降级。
+- 落地页：/plugins/otools-rscode/
+- 界面预览图：/plugins/otools-rscode/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文件树 —— 在文件树中集中查看与管理当前对象，状态一目了然。
+- 功能：编辑器 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开演示代码」即可看到「已打开」，演示不连接真实服务、不读写本机文件。
+
+### RemoteCtrl（otools-remotecrl）
+> RemoteCtrl，把常用工作装进 OTools 工作台。远程桌面控制、剪贴板同步与文件传输。
+- 落地页：/plugins/otools-remotecrl/
+- 界面预览图：/plugins/otools-remotecrl/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：连接 —— 在连接中集中查看与管理当前对象，状态一目了然。
+- 功能：受控端 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「发起演示连接」即可看到「已连接」，演示不连接真实服务、不读写本机文件。
+
+### 需求墙（otools-reqwall）
+> 需求墙，把常用工作装进 OTools 工作台。支持发布需求、展示需求列表和对需求 +1 的轻量需求墙插件。
+- 落地页：/plugins/otools-reqwall/
+- 界面预览图：/plugins/otools-reqwall/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：全部需求 —— 在全部需求中集中查看与管理当前对象，状态一目了然。
+- 功能：功能 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「支持这个演示需求」即可看到「13」，演示不连接真实服务、不读写本机文件。
+
+### 简历助手（otools-resume-helper）
+> 简历助手，把常用工作装进 OTools 工作台。收集候选人信息、项目经历与仓库分析，并生成简历风格草案的简历助手。
+- 落地页：/plugins/otools-resume-helper/
+- 界面预览图：/plugins/otools-resume-helper/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：个人信息 —— 在个人信息中集中查看与管理当前对象，状态一目了然。
+- 功能：求职意向 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成示例简历」即可看到「项目经历」，演示不连接真实服务、不读写本机文件。
+
+### Screen Draw（otools-screendraw）
+> 屏幕标注，把常用工作装进 OTools 工作台。快捷键或托盘一键唤起全屏透明标注层，画笔、荧光笔、图形、激光笔直接在任意应用上作画，支持点击穿透、白板模式与标注截图复制。
+- 落地页：/plugins/otools-screendraw/
+- 界面预览图：/plugins/otools-screendraw/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：画笔 —— 在画笔中集中查看与管理当前对象，状态一目了然。
+- 功能：形状 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「添加演示标注」即可看到「2 个标注」，演示不连接真实服务、不读写本机文件。
+
+### 电子印章（otools-seal-play）
+> 电子印章，把常用工作装进 OTools 工作台。生成公司章、合同章、个人印章等电子印章，并导出 PNG 或 SVG。
+- 落地页：/plugins/otools-seal-play/
+- 界面预览图：/plugins/otools-seal-play/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：公司章 —— 在公司章中集中查看与管理当前对象，状态一目了然。
+- 功能：合同章 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成演示印章」即可看到「印章预览」，演示不连接真实服务、不读写本机文件。
+
+### Snake（otools-snake）
+> 贪吃蛇，把常用工作装进 OTools 工作台。用按钮推进固定的贪吃蛇演示。
+- 落地页：/plugins/otools-snake/
+- 界面预览图：/plugins/otools-snake/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：游戏 —— 在游戏中集中查看与管理当前对象，状态一目了然。
+- 功能：体感 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「开始演示游戏」即可看到「得分 10」，演示不连接真实服务、不读写本机文件。
+
+### SoundCraft（otools-soundcraft）
+> SoundCraft，把音频处理装进 OTools 工作台。SoundCraft（开源、纯 Rust 重写的 Pro Tools 式数字音频工作站）的 OTools 插件版：多轨编辑、混音、MIDI、合成器与效果器插件，会话以单个 .scraftz 包存取。
+- 落地页：/plugins/otools-soundcraft/
+- 界面预览图：/plugins/otools-soundcraft/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：工程 —— 在工程中集中查看与管理当前对象，状态一目了然。
+- 功能：多轨 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示工程」即可看到「播放中」，演示不连接真实服务、不读写本机文件。
+
+### SpaceLens（otools-spacelens）
+> 空间透镜，把磁盘整理装进 OTools 工作台。SpaceSniffer 式磁盘空间分析：树图实时呈现文件夹与文件大小，支持下钻、打开文件夹与分类筛选。
+- 落地页：/plugins/otools-spacelens/
+- 界面预览图：/plugins/otools-spacelens/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：总览 —— 在总览中集中查看与管理当前对象，状态一目了然。
+- 功能：树图 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「扫描演示磁盘」即可看到「已扫描」，演示不连接真实服务、不读写本机文件。
+
+### SSLGo（otools-sslgo）
+> SSL 证书，把常用工作装进 OTools 工作台。TLS/证书与本地代理调试。
+- 落地页：/plugins/otools-sslgo/
+- 界面预览图：/plugins/otools-sslgo/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：证书列表 —— 在证书列表中集中查看与管理当前对象，状态一目了然。
+- 功能：ACME 账户 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「签发演示证书」即可看到「demo.otools.test」，演示不连接真实服务、不读写本机文件。
+
+### Starfish（otools-starfish）
+> 海星工具箱，把常用工作装进 OTools 工作台。时间戳、图片压缩/转换、二维码、加解密等常用小工具。
+- 落地页：/plugins/otools-starfish/
+- 界面预览图：/plugins/otools-starfish/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：JSON —— 在JSON中集中查看与管理当前对象，状态一目了然。
+- 功能：Base64 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「格式化演示 JSON」即可看到「格式化完成」，演示不连接真实服务、不读写本机文件。
+
+### Stock Desk（otools-stock）
+> 股票工作台，把常用工作装进 OTools 工作台。A股为主，兼顾港股和美股：自选分组、行情刷新、分时K线、价格提醒与本地持股记账。
+- 落地页：/plugins/otools-stock/
+- 界面预览图：/plugins/otools-stock/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：自选 —— 在自选中集中查看与管理当前对象，状态一目了然。
+- 功能：行情 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「刷新演示行情」即可看到「自选股 3」，演示不连接真实服务、不读写本机文件。
+
+### Poem Scroll（otools-tangshi）
+> 诗笺 · 唐诗三百首，把常用工作装进 OTools 工作台。从固定诗库切换一首古诗。
+- 落地页：/plugins/otools-tangshi/
+- 界面预览图：/plugins/otools-tangshi/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：诗库 —— 在诗库中集中查看与管理当前对象，状态一目了然。
+- 功能：随机 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「抽取一首演示唐诗」即可看到「静夜思」，演示不连接真实服务、不读写本机文件。
+
+### Toonflow（otools-toonflow）
+> Toonflow 短剧工坊，把内容策划装进 OTools 工作台。AI 短剧 / 漫剧创作：无限画布、剧本与分镜、角色场景资产、图像与视频生成。内置服务端，离线可用。
+- 落地页：/plugins/otools-toonflow/
+- 界面预览图：/plugins/otools-toonflow/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：项目 —— 在项目中集中查看与管理当前对象，状态一目了然。
+- 功能：剧本 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成演示分镜」即可看到「3 个镜头」，演示不连接真实服务、不读写本机文件。
+
+### BelugaTTS（otools-tts）
+> BelugaTTS，把常用工作装进 OTools 工作台。文本转语音与音色管理。
+- 落地页：/plugins/otools-tts/
+- 界面预览图：/plugins/otools-tts/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文本转语音 —— 在文本转语音中集中查看与管理当前对象，状态一目了然。
+- 功能：音色库 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「生成示例波形」即可看到「波形预览」，演示不连接真实服务、不读写本机文件。
+
+### UniPlayer（otools-uniplayer）
+> UniPlayer 播放器，把媒体播放装进 OTools 工作台。在 OTools 标签页播放本地视频，独立实例、续播与音轨字幕。
+- 落地页：/plugins/otools-uniplayer/
+- 界面预览图：/plugins/otools-uniplayer/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：媒体库 —— 在媒体库中集中查看与管理当前对象，状态一目了然。
+- 功能：播放列表 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示视频」即可看到「播放中」，演示不连接真实服务、不读写本机文件。
+
+### V2EX（otools-v2ex）
+> V2EX 社区，把社区阅读装进 OTools 工作台。浏览 V2EX 节点与最新、最热主题；用 Personal Access Token 登录后可看提醒与个人资料。
+- 落地页：/plugins/otools-v2ex/
+- 界面预览图：/plugins/otools-v2ex/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：节点 —— 在节点中集中查看与管理当前对象，状态一目了然。
+- 功能：主题 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开示例主题」即可看到「V2EX」，演示不连接真实服务、不读写本机文件。
+
+### VM（otools-vm）
+> 虚拟机，把虚拟机管理装进 OTools 工作台。在 Apple 芯片上跑 Windows 与 Linux 桌面虚拟机，共享目录、剪贴板、窗口自适应分辨率。
+- 落地页：/plugins/otools-vm/
+- 界面预览图：/plugins/otools-vm/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：虚拟机 —— 在虚拟机中集中查看与管理当前对象，状态一目了然。
+- 功能：快照 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「启动演示虚拟机」即可看到「运行中」，演示不连接真实服务、不读写本机文件。
+
+### Weiqi（otools-weiqi）
+> 围棋，把棋牌对局装进 OTools 工作台。在九路棋盘上进行一步网页演示。
+- 落地页：/plugins/otools-weiqi/
+- 界面预览图：/plugins/otools-weiqi/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：棋盘 —— 在棋盘中集中查看与管理当前对象，状态一目了然。
+- 功能：对局 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「落下演示棋子」即可看到「AI 思考」，演示不连接真实服务、不读写本机文件。
+
+### Xiangqi（otools-xiangqi）
+> 中国象棋，把棋牌对局装进 OTools 工作台。移动固定棋子并切换回合提示。
+- 落地页：/plugins/otools-xiangqi/
+- 界面预览图：/plugins/otools-xiangqi/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：棋盘 —— 在棋盘中集中查看与管理当前对象，状态一目了然。
+- 功能：对局 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「走一步演示棋」即可看到「红方回合」，演示不连接真实服务、不读写本机文件。
+
+### YoYoMusic（otools-yoyomusic）
+> 悠悠乐听，把音乐播放装进 OTools 工作台。本地音乐播放器：曲库/歌单/歌词/桌面歌词/9 种音频可视化/均衡器
+- 落地页：/plugins/otools-yoyomusic/
+- 界面预览图：/plugins/otools-yoyomusic/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：音乐库 —— 在音乐库中集中查看与管理当前对象，状态一目了然。
+- 功能：歌词 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「播放演示歌曲」即可看到「播放中」，演示不连接真实服务、不读写本机文件。
+
+### Ziplark Archiver（otools-ziplark）
+> Ziplark 压缩管理，把常用工作装进 OTools 工作台。Ziplark 归档引擎的 OTools 插件版：ZIP / RAR5 / 7z / tar / ISO / DEB / RPM / CAB / PKG 等格式的查看、预览、校验、解压与创建，支持 AES-256、分卷、多卷 RAR、归档比较与哈希。归档运算全部在插件原生库本地完成，文件选择走宿主 SDK 的页面内文件树，完全离线。
+- 落地页：/plugins/otools-ziplark/
+- 界面预览图：/plugins/otools-ziplark/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：归档 —— 在归档中集中查看与管理当前对象，状态一目了然。
+- 功能：文件列表 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「解压演示归档」即可看到「解包完成」，演示不连接真实服务、不读写本机文件。
+
+### ZITEXT Editor（otools-zitext）
+> ZITEXT 编辑器，把文本编辑装进 OTools 工作台。ZITEXT Editor 的 OTools 插件版：Monaco 多标签编辑器、80+ 语言高亮、分屏、查找替换、文件比较、大文件日志查看器、JSON/XML/YAML 与文本数据工具。记住上次打开的标签页，侧栏可同时挂多个文件夹，选择框默认隐藏 .git/.env 等隐藏项。文件通过宿主读写本机磁盘，完全离线。
+- 落地页：/plugins/otools-zitext/
+- 界面预览图：/plugins/otools-zitext/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文件 —— 在文件中集中查看与管理当前对象，状态一目了然。
+- 功能：编辑器 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开演示文档」即可看到「已打开」，演示不连接真实服务、不读写本机文件。
+
+### Wish Book（otools-wish-book）
+> 心愿存折，把目标管理装进 OTools 工作台。心愿存折：八种贴纸、八色彩色星与金银钻石星、逐颗金币音效、组合跨页兑换、预设加星规则、历史追溯、成长统计、A4 奖状及本地语音播报，支持本机和云端存档。
+- 落地页：/plugins/otools-wish-book/
+- 界面预览图：/plugins/otools-wish-book/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：我的心愿 —— 在我的心愿中集中查看与管理当前对象，状态一目了然。
+- 功能：奖励规则 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「点亮演示星星」即可看到「获得 1 颗星」，演示不连接真实服务、不读写本机文件。
+
+### Photopea（photopea-editor）
+> 在线PS，把图片处理装进 OTools 工作台。展示网页图像编辑器的画布和图层。
+- 落地页：/plugins/photopea-editor/
+- 界面预览图：/plugins/photopea-editor/overview-light.webp（明）/ overview-dark.webp（暗）
+- 功能：文件 —— 在文件中集中查看与管理当前对象，状态一目了然。
+- 功能：图层 —— 按照引导完成一次处理，每一步都有可见反馈，结果即时呈现。
+- 功能：本地样本可试 —— 点击「打开演示画布」即可看到「画布已就绪」，演示不连接真实服务、不读写本机文件。
 
 ## 常见问答
 
