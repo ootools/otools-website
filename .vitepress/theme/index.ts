@@ -28,6 +28,7 @@ import ApiMatrix from './components/ApiMatrix.vue';
 import DocCta from './components/DocCta.vue';
 import PluginLanding from './components/PluginLanding.vue';
 import PluginGrid from './components/PluginGrid.vue';
+import PluginMarket from './components/PluginMarket.vue';
 
 export default {
   ...DefaultTheme,
@@ -55,5 +56,6 @@ export default {
     app.component('DocCta', DocCta);
     app.component('PluginLanding', PluginLanding);
     app.component('PluginGrid', PluginGrid);
+    app.component('PluginMarket', PluginMarket);
   },
 };

@@ -3961,5 +3961,17 @@
       "api": "OTools-API",
       "note": "Kostenlos & Open Source · Plugin-Marktplatz wächst stetig · Windows und macOS"
     }
+  },
+  "pluginMarket": {
+    "eyebrow": "Plugin-Ökosystem",
+    "title": "Plugin-Markt",
+    "subtitle": "Alle Plugins – von Entwicklerwerkzeugen bis zu Alltags-Apps. Suche nach Name oder Funktion und öffne die Detailseite.",
+    "searchPlaceholder": "Name, Funktion oder ID suchen…",
+    "count": "{count} von {total} Plugins",
+    "clear": "Suche löschen",
+    "view": "Details ansehen",
+    "standalone": "Eigenständige App",
+    "emptyTitle": "Keine Plugins gefunden",
+    "emptySub": "Versuche einen anderen Suchbegriff oder lösche die Suche über die Schaltfläche."
   }
 }

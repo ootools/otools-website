@@ -3961,5 +3961,17 @@
       "api": "OTools API",
       "note": "무료·오픈소스 · 플러그인 마켓 지속 업데이트 · Windows와 macOS 지원"
     }
+  },
+  "pluginMarket": {
+    "eyebrow": "플러그인 생태계",
+    "title": "플러그인 마켓",
+    "subtitle": "개발 도구부터 일상 앱까지 모든 플러그인을 한눈에. 이름이나 기능으로 검색하고 상세 페이지를 열어보세요.",
+    "searchPlaceholder": "이름·기능·ID 검색…",
+    "count": "전체 {total}개 중 {count}개",
+    "clear": "검색 지우기",
+    "view": "자세히 보기",
+    "standalone": "독립 앱",
+    "emptyTitle": "일치하는 플러그인이 없습니다",
+    "emptySub": "다른 키워드를 입력하거나 위 버튼으로 검색을 지워보세요."
   }
 }

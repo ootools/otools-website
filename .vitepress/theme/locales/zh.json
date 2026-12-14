@@ -3961,5 +3961,17 @@
       "api": "OTools API",
       "note": "免费开源 · 插件市场持续更新 · 支持 Windows 与 macOS"
     }
+  },
+  "pluginMarket": {
+    "eyebrow": "插件生态",
+    "title": "插件市场",
+    "subtitle": "从开发工具到生活创意，全部插件一站浏览。按名称或功能搜索，点开即可查看介绍、截图与下载。",
+    "searchPlaceholder": "搜索插件名称、功能或 ID…",
+    "count": "共 {count} / {total} 个插件",
+    "clear": "清空搜索",
+    "view": "查看详情",
+    "standalone": "独立 APP",
+    "emptyTitle": "没有找到匹配的插件",
+    "emptySub": "换个关键词，或用上面的按钮清空搜索。"
   }
 }

@@ -101,7 +101,7 @@ const readLocale = (p) => {
 };
 const regSrc = fs.readFileSync(path.join(repoRoot, '.vitepress/theme/plugins/registry.ts'), 'utf8');
 const regInfo = {};
-for (const m of regSrc.matchAll(/'(otools-[a-z]+)':\s*\{([\s\S]*?)\n {2}\},/g)) {
+for (const m of regSrc.matchAll(/^  '([^']+)':\s*\{([\s\S]*?)\n {2}\},/gm)) {
   const [, key, body] = m;
   regInfo[key] = {
     name: body.match(/name:\s*'([^']+)'/)?.[1] ?? key,
@@ -115,15 +115,22 @@ const zhCopy = readLocale('').pluginLanding ?? {};
 const resolveReleases = (raw) => raw.replace(/\$\{RELEASES\}/g, RELEASE_BASE);
 
 const pluginLines = [];
-for (const [key, seo] of Object.entries(PLUGIN_SEO)) {
-  const reg = regInfo[key] ?? { name: seo.name, releases: '', firstScene: 'workspace' };
+// 以 registry / plugins/*.md 的全部插件为准，而不是只有 SEO 档案的那部分——
+// 否则 facepack / gif / otools-video 等 24 个插件会从 llms.txt 里整段消失。
+const allPluginKeys = Object.keys(regInfo).length ? Object.keys(regInfo) : Object.keys(PLUGIN_SEO);
+for (const key of allPluginKeys) {
+  const seo = PLUGIN_SEO[key] ?? {};
+  const reg = regInfo[key] ?? { name: seo.name || key, releases: '', firstScene: 'workspace' };
   const copy = zhCopy[key] ?? {};
   const feats = Array.isArray(copy.features)
     ? copy.features.map((f) => `- 功能：${f.title} —— ${f.desc}`).join('\n')
     : '';
   // 竞品只提一次，后面用「相对同类」承接，避免每条优势都重复一长串产品名
-  const rivals = seo.competitors.slice(0, 4).join(' / ');
-  const adv = seo.advantages.map((a) => `- 相比同类（${rivals} 等）：${a}`).join('\n');
+  const competitors = seo.competitors ?? [];
+  const rivals = competitors.slice(0, 4).join(' / ');
+  const adv = rivals
+    ? (seo.advantages ?? []).map((a) => `- 相比同类（${rivals} 等）：${a}`).join('\n')
+    : '';
   const releases = resolveReleases(reg.releases ?? '');
   pluginLines.push(
     [
@@ -133,7 +140,7 @@ for (const [key, seo] of Object.entries(PLUGIN_SEO)) {
       releases ? `- 独立版下载：${releases}` : '',
       `- 界面预览图：${SITE_BASE}/plugins/${key}/${reg.firstScene}-light.webp（明）/ ${reg.firstScene}-dark.webp（暗）`,
       feats,
-      `- 对比对象：${seo.competitors.join('、')}`,
+      competitors.length ? `- 对比对象：${competitors.join('、')}` : '',
       adv,
     ]
       .filter(Boolean)

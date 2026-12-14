@@ -146,7 +146,10 @@ export const RELEASE_BASE = 'https://github.com/ootools/otools-publish/releases/
 export function readRegistry(rootDir) {
   const src = fs.readFileSync(path.join(rootDir, '.vitepress/theme/plugins/registry.ts'), 'utf8');
   const map = {};
-  for (const m of src.matchAll(/'(otools-[a-z]+)':\s*\{([\s\S]*?)\n  \},/g)) {
+  // ⚠️ 不能写成 '(otools-[a-z]+)'：这会漏掉含连字符的 key（otools-puter-3d）
+  // 和非 otools 前缀的 key（facepack / gif / photopea-editor），导致这些插件页
+  // 拿不到 name / releases / 截图，SEO 直接退化成空壳。
+  for (const m of src.matchAll(/^  '([^']+)':\s*\{([\s\S]*?)\n  \},/gm)) {
     const [, key, body] = m;
     const name = body.match(/name:\s*'([^']+)'/)?.[1] ?? key;
     const rawReleases = body.match(/releases:\s*`([^`]+)`/)?.[1] ?? '';
@@ -176,10 +179,11 @@ export function readLocales(rootDir) {
 }
 
 /** 该相对路径是不是插件落地页。 */
-export function pluginKeyOf(relativePath) {
-  const m = String(relativePath).match(/(?:^|\/)plugins\/(otools-[a-z]+)\.md$/);
+export function pluginKeyOf(relativePath, registry = {}) {
+  const m = String(relativePath).match(/(?:^|\/)plugins\/([a-z0-9-]+)\.md$/);
   if (!m) return null;
-  return PLUGIN_KEYS.includes(m[1]) ? m[1] : null;
+  // 只要 key 出现在 SEO 档案或 registry 里就算插件落地页（含 facepack 等非 otools 前缀）。
+  return PLUGIN_KEYS.includes(m[1]) || Object.hasOwn(registry, m[1]) ? m[1] : null;
 }
 
 /**
@@ -193,6 +197,12 @@ export function createSeoTransform(ctx = {}) {
   const rootDir = ctx.rootDir;
   const locales = ctx.locales ?? readLocales(rootDir);
   const registry = ctx.registry ?? readRegistry(rootDir);
+  // 插件市场页的 ItemList 以 plugins/*.md 为准，保证 listing 与详情页一一对应。
+  const marketPlugins = rootDir
+    ? fs.readdirSync(path.join(rootDir, 'plugins'))
+        .filter((f) => f.endsWith('.md') && f !== 'index.md')
+        .map((f) => f.replace(/\.md$/, ''))
+    : PLUGIN_KEYS;
 
   return function transformPageData(pageData) {
     const relativePath = pageData.relativePath ?? '';
@@ -204,7 +214,8 @@ export function createSeoTransform(ctx = {}) {
     const canonicalUrl = `${SITE_ORIGIN}${routeOf(relativePath, prefix)}`;
 
     const locale = locales[prefix] ?? {};
-    const pluginKey = pluginKeyOf(relativePath);
+    const pluginKey = pluginKeyOf(relativePath, registry);
+    const isPluginMarket = /(^|\/)plugins\/index\.md$/.test(relativePath);
 
     let title;
     let description;
@@ -213,9 +224,11 @@ export function createSeoTransform(ctx = {}) {
     let jsonLd = [];
 
     if (pluginKey) {
-      const seo = PLUGIN_SEO[pluginKey];
-      const reg = registry[pluginKey] ?? { name: seo.name, releases: '', firstScene: 'workspace' };
-      const brand = reg.name || seo.name;
+      // 个别插件（如 otools-video）尚未写独立 SEO 档案，用空对象兜底，
+      // 保证它仍能从 locale 文案生成完整的 title / description / JSON-LD。
+      const seo = PLUGIN_SEO[pluginKey] ?? {};
+      const reg = registry[pluginKey] ?? { name: seo.name || pluginKey, releases: '', firstScene: 'workspace' };
+      const brand = reg.name || seo.name || pluginKey;
       const copy = locale?.pluginLanding?.[pluginKey] ?? {};
       const tagline = typeof copy.tagline === 'string' ? copy.tagline : '';
       const sub = typeof copy.sub === 'string' ? copy.sub : '';
@@ -232,10 +245,10 @@ export function createSeoTransform(ctx = {}) {
         sub,
         ...highlights,
         ...features.map((f) => f?.title),
-        ...(seo.terms[prefix] ?? seo.terms.en ?? []),
+        ...(seo.terms?.[prefix] ?? seo.terms?.en ?? []),
         // 「X 替代」句式逐语言；竞品名本身不翻译
-        ...seo.competitors.map((c) => (VS_FORMAT[prefix] ?? VS_FORMAT.en).replace('${c}', c)),
-        ...seo.competitors,
+        ...(seo.competitors ?? []).map((c) => (VS_FORMAT[prefix] ?? VS_FORMAT.en).replace('${c}', c)),
+        ...(seo.competitors ?? []),
       ]);
 
       // ⚠️ 落地页是深色沉浸（站点固定浅色 appearance:false，组件固定取暗色截图），
@@ -267,7 +280,7 @@ export function createSeoTransform(ctx = {}) {
           '@type': 'BreadcrumbList',
           itemListElement: [
             { '@type': 'ListItem', position: 1, name: 'OTools', item: `${SITE_ORIGIN}${SITE_BASE}${prefix ? `/${prefix}` : ''}/` },
-            { '@type': 'ListItem', position: 2, name: seo.name, item: canonicalUrl },
+            { '@type': 'ListItem', position: 2, name: brand, item: canonicalUrl },
           ],
         },
       ];
@@ -294,7 +307,17 @@ export function createSeoTransform(ctx = {}) {
       keywords = buildKeywords([
         'OTools',
         ...(SITE_TERMS[prefix] ?? SITE_TERMS.en ?? []),
+        // 市场页是插件发现入口，补上本地化的品类词（不能硬编码中文）。
+        locale?.pluginMarket?.title,
+        locale?.pluginMarket?.eyebrow,
       ]);
+
+      if (isPluginMarket) {
+        const frontmatterDesc = pageData.frontmatter?.description;
+        if (typeof frontmatterDesc === 'string' && frontmatterDesc.trim()) {
+          description = frontmatterDesc.trim();
+        }
+      }
 
       if (/\/guide\//.test(`/${relativePath}`) || /\/guide\/[^/]*\.md$/.test(relativePath)) {
         jsonLd = [
@@ -325,6 +348,30 @@ export function createSeoTransform(ctx = {}) {
                 '@type': 'ListItem',
                 position: i + 1,
                 name: PLUGIN_SEO[k].name,
+                url: `${SITE_ORIGIN}${routeOf(`plugins/${k}.md`, prefix)}`,
+              })),
+            },
+          },
+        ];
+      } else if (isPluginMarket) {
+        // 插件市场是全部插件的索引页，用 CollectionPage + ItemList 告诉爬虫/AI
+        // 每个 plugin key 对应的详情 URL（比只给一个空壳页面有效得多）。
+        jsonLd = [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'CollectionPage',
+            name: title,
+            description,
+            url: canonicalUrl,
+            inLanguage: hreflang,
+            isPartOf: { '@type': 'WebSite', name: 'OTools', url: `${SITE_ORIGIN}${SITE_BASE}${prefix ? `/${prefix}` : ''}/` },
+            mainEntity: {
+              '@type': 'ItemList',
+              numberOfItems: marketPlugins.length,
+              itemListElement: marketPlugins.map((k, i) => ({
+                '@type': 'ListItem',
+                position: i + 1,
+                name: registry[k]?.name || PLUGIN_SEO[k]?.name || k,
                 url: `${SITE_ORIGIN}${routeOf(`plugins/${k}.md`, prefix)}`,
               })),
             },

@@ -40,6 +40,7 @@ export default defineConfig({
         nav: [
           { text: 'Home', link: '/en/' },
           { text: 'Features', link: '/en/features' },
+          { text: 'Plugin Market', link: '/en/plugins/' },
           { text: 'Docs', link: '/en/guide/overview' },
           { text: 'Changelog', link: '/en/guide/changelog' },
         ],
@@ -72,6 +73,7 @@ export default defineConfig({
         nav: [
           { text: 'ホーム', link: '/ja/' },
           { text: '機能', link: '/ja/features' },
+          { text: 'プラグイン市場', link: '/ja/plugins/' },
           { text: 'ドキュメント', link: '/ja/guide/overview' },
           { text: '更新履歴', link: '/ja/guide/changelog' },
         ],
@@ -104,6 +106,7 @@ export default defineConfig({
         nav: [
           { text: '홈', link: '/ko/' },
           { text: '기능', link: '/ko/features' },
+          { text: '플러그인 마켓', link: '/ko/plugins/' },
           { text: '문서', link: '/ko/guide/overview' },
           { text: '변경 로그', link: '/ko/guide/changelog' },
         ],
@@ -136,6 +139,7 @@ export default defineConfig({
         nav: [
           { text: 'Accueil', link: '/fr/' },
           { text: 'Fonctionnalités', link: '/fr/features' },
+          { text: 'Marché des plugins', link: '/fr/plugins/' },
           { text: 'Documentation', link: '/fr/guide/overview' },
           { text: 'Journal des modifications', link: '/fr/guide/changelog' },
         ],
@@ -168,6 +172,7 @@ export default defineConfig({
         nav: [
           { text: 'Inicio', link: '/es/' },
           { text: 'Funciones', link: '/es/features' },
+          { text: 'Mercado de plugins', link: '/es/plugins/' },
           { text: 'Documentación', link: '/es/guide/overview' },
           { text: 'Registro de cambios', link: '/es/guide/changelog' },
         ],
@@ -200,6 +205,7 @@ export default defineConfig({
         nav: [
           { text: 'Startseite', link: '/de/' },
           { text: 'Funktionen', link: '/de/features' },
+          { text: 'Plugin-Markt', link: '/de/plugins/' },
           { text: 'Dokumentation', link: '/de/guide/overview' },
           { text: 'Änderungsprotokoll', link: '/de/guide/changelog' },
         ],
@@ -232,6 +238,7 @@ export default defineConfig({
         nav: [
           { text: 'Главная', link: '/ru/' },
           { text: 'Возможности', link: '/ru/features' },
+          { text: 'Маркет плагинов', link: '/ru/plugins/' },
           { text: 'Документация', link: '/ru/guide/overview' },
           { text: 'История изменений', link: '/ru/guide/changelog' },
         ],
@@ -276,6 +283,7 @@ export default defineConfig({
     nav: [
       { text: '首页', link: '/' },
       { text: '功能', link: '/features' },
+      { text: '插件市场', link: '/plugins/' },
       { text: '文档', link: '/guide/overview' },
       { text: '更新日志', link: '/guide/changelog' },
     ],

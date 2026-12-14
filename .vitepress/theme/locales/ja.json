@@ -3961,5 +3961,17 @@
       "api": "OTools API",
       "note": "無料・オープンソース · プラグインマーケットは継続更新 · Windows と macOS に対応"
     }
+  },
+  "pluginMarket": {
+    "eyebrow": "プラグインエコシステム",
+    "title": "プラグイン市場",
+    "subtitle": "開発ツールから日常アプリまで、すべてのプラグインをまとめて確認。名前や機能で検索して詳細ページへ。",
+    "searchPlaceholder": "名前・機能・ID で検索…",
+    "count": "{total} 個中 {count} 件",
+    "clear": "検索をクリア",
+    "view": "詳細を見る",
+    "standalone": "独立アプリ",
+    "emptyTitle": "該当するプラグインがありません",
+    "emptySub": "別のキーワードを試すか、上のボタンで検索をクリアしてください。"
   }
 }
