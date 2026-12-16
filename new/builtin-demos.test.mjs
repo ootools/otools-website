@@ -5,16 +5,25 @@ import { builtinDemos } from './demos/registry.mjs';
 import { findPlugins } from './panel-model.mjs';
 import { exercise, loadSFC, Vue, renderToString, text, attr, action, click, input } from './demo-test-utils.mjs';
 
-test('registry covers exactly 46 host manifests plus three host entries', async () => {
-  const dirs = await readdir(new URL('../../otools/plugins/', import.meta.url), { withFileTypes: true });
+test('registry covers every host manifest plus three host entries', async () => {
+  const candidates = [
+    new URL('../../otools-core/plugins/', import.meta.url),
+    new URL('../../otools/plugins/', import.meta.url),
+  ];
+  let pluginRoot;
+  for (const candidate of candidates) {
+    try { await readdir(candidate, { withFileTypes: true }); pluginRoot = candidate; break; }
+    catch (err) { if (err.code !== 'ENOENT') throw err; }
+  }
+  assert.ok(pluginRoot, `no plugin manifest directory found in ${candidates.join(', ')}`);
+  const dirs = await readdir(pluginRoot, { withFileTypes: true });
   const ids = [];
   for (const entry of dirs) {
     if (!entry.isDirectory()) continue;
     const dir = entry.name;
-    try { ids.push(JSON.parse(await readFile(new URL(`../../otools/plugins/${dir}/plugin.json`, import.meta.url), 'utf8')).packid); }
+    try { ids.push(JSON.parse(await readFile(new URL(`${dir}/plugin.json`, pluginRoot), 'utf8')).packid); }
     catch (err) { if (err.code !== 'ENOENT') throw err; }
   }
-  assert.equal(ids.length, 46);
   assert.deepEqual(Object.keys(builtinDemos).sort(), [...ids, 'market', 'otools-config', 'otools-dev'].sort());
   for (const id of Object.keys(builtinDemos)) assert.ok(findPlugins('').some(app => app.packid === id), id + ' in launcher');
 });

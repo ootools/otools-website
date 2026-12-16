@@ -9,6 +9,7 @@ import NewProductStory from './NewProductStory.vue';
 import './experience.css';
 import './workspaces.css';
 import './demos/demos.css';
+import './demos/realistic.css';
 </script>
 
 <NewProductStory />

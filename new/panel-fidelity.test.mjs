@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { parse, compileScript } from '@vue/compiler-sfc';
 import * as Vue from 'vue';
 import { renderToString } from '@vue/server-renderer';
+import { DemoShellStub } from './demo-test-utils.mjs';
 
 const root = path.dirname(fileURLToPath(import.meta.url));
 const components = new Map();
@@ -25,6 +26,7 @@ async function loadComponent(file) {
     const [, binding, specifier] = match;
     if (specifier === 'vue') imports[specifier] = Vue;
     else if (specifier === 'vitepress') imports[specifier] = { withBase: (url) => url };
+    else if (specifier === './DemoShell.vue') imports[specifier] = { default: DemoShellStub };
     else if (specifier.endsWith('.vue')) imports[specifier] = { default: await loadComponent(specifier.replace('./', '')) };
     else if (specifier.endsWith('.mjs')) imports[specifier] = await import(new URL(specifier, import.meta.url));
     else imports[specifier] = { default: specifier };

@@ -17,6 +17,7 @@ import DevPorting from './components/DevPorting.vue';
 import '../../new/experience.css';
 import '../../new/workspaces.css';
 import '../../new/demos/demos.css';
+import '../../new/demos/realistic.css';
 
 // ── 旧首页组件（保留注册，兼容 features 等页面与历史引用）──────────────────────
 import HeroIntro from './components/HeroIntro.vue';
